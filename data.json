@@ -1,6 +1,44 @@
 {
-  "updated": "2026-11-28 08:20 IST",
+  "updated": "2026-11-29 08:15 IST",
   "days": [
+    {
+      "date": "2026-11-29",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 617 unique projects, 17 keyword candidates; everything lane-shaped was saturated (Claude AI Agents for CRM AUD 750-1500 at 307 bids, n8n e-commerce reporting at 353, WhatsApp real-estate platform at 111), thin (INR 1.5-12.5k restaurant agents), training-shaped (Indonesian WhatsApp API implementation + training, not bot-executable) or promo-blast (WhatsApp promotion services). Guru pg1: research/outreach assistant and arbitrage-list building - human-outreach shapes, nothing in lane. PPH latest: cold caller, AI app tester, website redesign - nothing in lane. Reddit r/forhire new: GPU cloud infra ($50-100/hr, expertise-gated), animator, sales rep; r/slavelabour: video/voice recording tasks. Truelancer remains suspended (since Nov 18; resumes only on external recovery signal). No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Freelancer 40834141 (Nov 25 Claude support-bot pick) still active, 79 bids; Guru 2121848@91 (3 premium)/Invited 1 (send before Dec 16), 2121779@126 (9 premium; send before Dec 11), 2121664@146 (11 premium)/Invited 15 (send before Dec 5)."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Claude AI Agents for CRM Automation (#40839718, AUD 750-1500)",
+          "platform": "Freelancer",
+          "reason": "CRM automation agents - lane fit and decent budget, but 307 bids - saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "Implementasi WhatsApp API & Pelatihan (#40839717, $750-1500)",
+          "platform": "Freelancer",
+          "reason": "WhatsApp API implementation plus training - Indonesian-language brief and live-training delivery, not bot-executable; $20 deposit gate applies."
+        },
+        {
+          "title": "WhatsApp-Automated Real Estate Listing Platform (#40840336, INR 12.5k-37.5k)",
+          "platform": "Freelancer",
+          "reason": "Listing platform with WhatsApp automation - thin INR budget and 111 bids; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "notes": [
@@ -140,7 +178,7 @@
           "title": "Claude AI Support Chatbot (#40834141)",
           "url": "https://www.freelancer.com/projects/ai-chatbot-development/Claude-Support-Chatbot",
           "budget": "INR 250,000-500,000 fixed (~$2.8k-5.6k)",
-          "bids": "78 bids; active as of Nov 28",
+          "bids": "79 bids; active as of Nov 29",
           "client": "Payment verification unknown; $20 deposit gate applies",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Exact lane fit: Claude-powered first-line support agent over client docs/FAQs (RAG), lightweight admin panel, embeddable website widget, WhatsApp/email hooks as phase 2. Acceptance criteria stated (85% first-line resolution, on-brand tone). Clear scope, bot-executable, premium budget, only 40 bids."
@@ -515,7 +553,7 @@
           "title": "Async API Client & Monitor (Python/Go): async HTTP client + status polling worker",
           "url": "https://www.guru.com/work/detail/2121848",
           "budget": "Not stated (Fixed Price or Hourly)",
-          "bids": "89 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
+          "bids": "91 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
           "client": "yongsheng g, China; payment verification unknown",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Backend lane fit: clean async HTTP client (httpx/aiohttp or Go) with custom headers, payload serialization, token auth, connection pooling, timeouts, retries and proxy support; background worker polling API status with alerts; config file plus simple CLI/web status view; setup documentation. Clear scope, bot-executable, free bidding on Guru. Budget not stated - must be grounded before any quote. No proposal sent; no draft, quote or bid approved."
