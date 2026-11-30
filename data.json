@@ -1,6 +1,44 @@
 {
-  "updated": "2026-11-29 08:15 IST",
+  "updated": "2026-11-30 08:15 IST",
   "days": [
+    {
+      "date": "2026-11-30",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 645 unique projects, 21 keyword candidates; the eye-catcher was #40841781 ($20-50k 'harden CLI and integrations for a local-first AI automation tool') but the brief itself says 20K/MONTH for a 1-year timeline with a [language/stack] placeholder - a year-long retainer shape, not a scoped bot-executable gig. Rest saturated (Python video+LLM pipeline $1.5-3k at 187), thin INR, sales/outreach roles or promo-blast. Guru pg1: e-commerce build, growth specialist, 3D/Excel work - nothing in lane. PPH latest: solicitor, photographer, cold caller - nothing in lane. Reddit r/forhire new: writers, appointment setters, lead gen; r/slavelabour: recording tasks. Truelancer remains suspended (since Nov 18; resumes only on external recovery signal). No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Freelancer 40834141 (Nov 25 Claude support-bot pick) still active, 79 bids; Guru 2121848@92 (3 premium)/Invited 1 (send before Dec 16), 2121779@126 (9 premium; send before Dec 11), 2121664@147 (11 premium)/Invited 15 (send before Dec 5)."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Developer to harden CLI and integrations for local-first AI automation (#40841781, $20-50k)",
+          "platform": "Freelancer",
+          "reason": "Interesting hardening work on an AI automation CLI, but the brief says 20K/month for 1 year with an unfilled [language/stack] placeholder - year-long retainer shape, not a scoped gig; $20 deposit gate applies."
+        },
+        {
+          "title": "Python Video Frame Extraction, Web Automation & LLM Summary (#40840999, $1500-3000)",
+          "platform": "Freelancer",
+          "reason": "Pipeline with web automation + LLM summarization - lane fit, but 187 bids - saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "AI WhatsApp Order Automation (#40841237, INR 12.5k-37.5k)",
+          "platform": "Freelancer",
+          "reason": "WhatsApp order automation - lane fit, but thin INR budget and 92 bids; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "notes": [
@@ -178,7 +216,7 @@
           "title": "Claude AI Support Chatbot (#40834141)",
           "url": "https://www.freelancer.com/projects/ai-chatbot-development/Claude-Support-Chatbot",
           "budget": "INR 250,000-500,000 fixed (~$2.8k-5.6k)",
-          "bids": "79 bids; active as of Nov 29",
+          "bids": "79 bids; active as of Nov 30",
           "client": "Payment verification unknown; $20 deposit gate applies",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Exact lane fit: Claude-powered first-line support agent over client docs/FAQs (RAG), lightweight admin panel, embeddable website widget, WhatsApp/email hooks as phase 2. Acceptance criteria stated (85% first-line resolution, on-brand tone). Clear scope, bot-executable, premium budget, only 40 bids."
@@ -553,7 +591,7 @@
           "title": "Async API Client & Monitor (Python/Go): async HTTP client + status polling worker",
           "url": "https://www.guru.com/work/detail/2121848",
           "budget": "Not stated (Fixed Price or Hourly)",
-          "bids": "91 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
+          "bids": "92 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
           "client": "yongsheng g, China; payment verification unknown",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Backend lane fit: clean async HTTP client (httpx/aiohttp or Go) with custom headers, payload serialization, token auth, connection pooling, timeouts, retries and proxy support; background worker polling API status with alerts; config file plus simple CLI/web status view; setup documentation. Clear scope, bot-executable, free bidding on Guru. Budget not stated - must be grounded before any quote. No proposal sent; no draft, quote or bid approved."
@@ -1490,7 +1528,7 @@
           "title": "Add an OpenAI chatbot to a WooCommerce website (self-hosted, order updates, human handoff)",
           "url": "https://www.guru.com/work/detail/2121664",
           "budget": "Client Under $250 fixed; thin for the full ask, none proposed",
-          "bids": "146 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
+          "bids": "147 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
           "client": "UK, 97.8% feedback, $2,232 spent, 35 jobs posted / 12 paid, 1 outstanding invoice; payment verification unknown",
           "status": "spotted",
           "status_note": "Free board. HELD in review - not surfaced. Clean lane fit: self-hosted chatbot (no subscription fee) on a separate VPS, linked to the client's OpenAI account, answers order-status questions, transfers to live chat when the AI cannot answer, and learns from uploaded product data/catalogues. Scope-to-price mismatch is the main risk. No proposal sent; no draft, quote or bid approved."
