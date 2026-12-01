@@ -1,6 +1,54 @@
 {
-  "updated": "2026-11-30 08:15 IST",
+  "updated": "2026-12-01 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-01",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 695 unique projects, 65 keyword candidates; nothing clearly exceptional - the in-lane items were all saturated (WordPress AI Assistant Integration $250-750 at 375 bids, AI Document Organization Automation $250-750 at 189, Multi-Location Inventory Web App INR 25-100k at 125) or not clean scoped gigs ('AI Enhancement for Existing Websites' INR 75-150k mixes AI tweaks with a full Flutter app + KYC/payment build). Two shady ones rejected outright (bulk Claude subscription reselling for Vietnam; commission-only appointment setter). Guru pg1: VA (US/Canada only), crypto exchange, 3D/art, video editing, e-commerce build at 68 quotes - nothing in lane. PPH latest (sort=Latest verified): book cover, vector images, video editors, Zoho-to-Monday migration at 54 proposals, WordPress build $218 at 80 proposals, M365 Copilot agent with live screen-share walkthrough (live-session shape) - nothing in lane. Reddit r/forhire new: writers, devs-for-hire, SDR/promoter roles; r/slavelabour: SEO specialist (explicit no-AI condition), UGC creators, game-server players. Truelancer remains suspended (since Nov 18; resumes only on external recovery signal). No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Freelancer 40834141 (Nov 25 Claude support-bot pick) still active, 79 bids; Guru 2121848@92 (3 premium)/Invited 1 (send before Dec 16), 2121779@128 (9 premium; send before Dec 11), 2121664@147 (11 premium)/Invited 15 (send before Dec 5)."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "WordPress AI Assistant Integration (#40843295, $250-750)",
+          "platform": "Freelancer",
+          "reason": "AI chat assistant trained on site content + FAQ with honest fallback - lane fit, but 375 bids - fully saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "AI Document Organization Automation (#40842658, $250-750)",
+          "platform": "Freelancer",
+          "reason": "AI document sorting/labeling pipeline - lane fit, but 189 bids - saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "Multi-Location Inventory Web App (#40843142, INR 25k-100k)",
+          "platform": "Freelancer",
+          "reason": "Clear inventory/AVCO scope, bot-executable, but 125 bids - saturated, INR range; $20 deposit gate applies."
+        },
+        {
+          "title": "AI Enhancement for Existing Websites (#40843664, INR 75k-150k)",
+          "platform": "Freelancer",
+          "reason": "Good budget, but the brief sprawls: AI tweaks plus a full Flutter app with OTP/KYC/payment/e-sign modules - not a clean scoped gig; 81 bids; $20 deposit gate applies."
+        },
+        {
+          "title": "Bulk Claude Subscriptions for Vietnam (#40843261, $50-100k)",
+          "platform": "Freelancer",
+          "reason": "Bulk sourcing and transfer of personal Claude accounts - subscription reselling, violates platform terms; shady, rejected outright."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "notes": [
@@ -216,7 +264,7 @@
           "title": "Claude AI Support Chatbot (#40834141)",
           "url": "https://www.freelancer.com/projects/ai-chatbot-development/Claude-Support-Chatbot",
           "budget": "INR 250,000-500,000 fixed (~$2.8k-5.6k)",
-          "bids": "79 bids; active as of Nov 30",
+          "bids": "79 bids; active as of Dec 1",
           "client": "Payment verification unknown; $20 deposit gate applies",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Exact lane fit: Claude-powered first-line support agent over client docs/FAQs (RAG), lightweight admin panel, embeddable website widget, WhatsApp/email hooks as phase 2. Acceptance criteria stated (85% first-line resolution, on-brand tone). Clear scope, bot-executable, premium budget, only 40 bids."
@@ -961,7 +1009,7 @@
           "title": "Medical Literature AI Search tool (RAG over PubMed/Europe PMC/ClinicalTrials.gov)",
           "url": "https://www.guru.com/work/detail/2121779",
           "budget": "Client $500-1k fixed (1-3 months, potential ongoing)",
-          "bids": "126 quotes (9 premium), Invited 0, Hired 0; send before Dec 11",
+          "bids": "128 quotes (9 premium), Invited 0, Hired 0; send before Dec 11",
           "client": "Saudi Arabia; $950 spent, 100%; payment verification unknown",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Squarely in the agentic-AI lane: automated biomedical literature search with RAG, strict source anchoring (every claim mapped to a retrieved snippet, 'Not Reported' when absent), inline citations with PMID/DOI, audit log, and three structured outputs (therapy-area digest, critical appraisal, medical-inquiry response). Python FastAPI/Flask + LangChain/LlamaIndex + vector DB + light frontend. Clear scope, realistic budget, free bidding on Guru. Heavy competition (60 quotes). No proposal sent; no draft, quote or bid approved."
@@ -2686,10 +2734,10 @@
       "boards": "Guru newest/live Shopify-POS, AI/automation categories; Truelancer pages1-2/live Excel-Word filtering; PPH newest/search; Freelancer99 active API jobs and AI workflow detail. Reddit sources attempted, Contra skipped, Upwork no new clearance.",
       "picks": [],
       "rejects": [
-        "Truelancer662120 Excel/Word data filtering \u20b918000/80proposals: no file/record count, selection rules or deadline; new client0paid. Native hardware roles and $50 dropshipping store excluded.",
+        "Truelancer662120 Excel/Word data filtering ₹18000/80proposals: no file/record count, selection rules or deadline; new client0paid. Native hardware roles and $50 dropshipping store excluded.",
         "Guru2121378 Shopify inventory/sales/POS integration no named POS/budget, gated; full-time dev and general manager human roles excluded.",
         "PPH costing-estimation workbook $101 could fit but paid-access route excluded; LinkedIn/Apollo scraping and account recovery rejected.",
-        "Freelancer40770375 n8n \u00a320-250/180bids vague workflow; AI workflow $250-750/46bids no named tasks.40770449 PDF-to-Excel app ~\u20b95000 expectation unseen source/template; data entry unspecified volume. None exceptional given $20 deposit gate."
+        "Freelancer40770375 n8n £20-250/180bids vague workflow; AI workflow $250-750/46bids no named tasks.40770449 PDF-to-Excel app ~₹5000 expectation unseen source/template; data entry unspecified volume. None exceptional given $20 deposit gate."
       ]
     },
     {
@@ -2708,9 +2756,9 @@
       "picks": [],
       "rejects": [
         "Guru2121366 configurable NAS store: unspecified budget, unanswered compatibility/catalog/accounting scope, Why can't I apply gate. MSP ongoing human/system administration; Ivory Coast QA geo restriction.",
-        "Truelancer662067 $100 long-term AI startup role unbounded;661949 \u20b92000 bug/pipeline task no actual bugs/scripts/acceptance criteria. $5 custom ecommerce and paid Google reviews rejected.",
+        "Truelancer662067 $100 long-term AI startup role unbounded;661949 ₹2000 bug/pipeline task no actual bugs/scripts/acceptance criteria. $5 custom ecommerce and paid Google reviews rejected.",
         "PPH scoped PostgreSQL14functions/18bindings production install blocked by paid-access route;8page editable desktop/mobile illustrated football design broad, pregnancy book UK-only.",
-        "Freelancer40768452 \u00a3750-1500 AI assistant broad scheduling/email/quotes/leads/chatbot188bids.40768643 Word-only chapter formatting unseen template46bids not exceptional given $20 deposit. Azure RCA CAD10-30 underpriced, QuickBooks native desktop experience/access unverified."
+        "Freelancer40768452 £750-1500 AI assistant broad scheduling/email/quotes/leads/chatbot188bids.40768643 Word-only chapter formatting unseen template46bids not exceptional given $20 deposit. Azure RCA CAD10-30 underpriced, QuickBooks native desktop experience/access unverified."
       ]
     },
     {
@@ -3060,7 +3108,7 @@
       "picks": [],
       "rejects": [
         "Guru: television streaming reseller setup has no budget and requires cross-device IPTV experience; cat-house job requires physical fabrication/shipping; speculative forces device is outside scope.",
-        "PeoplePerHour: the \u00a3250 Elementor sales page is well scoped, but the paid freelancer signup route remains dropped. Database harvesting rejected.",
+        "PeoplePerHour: the £250 Elementor sales page is well scoped, but the paid freelancer signup route remains dropped. Database harvesting rejected.",
         "Hubstaff: full-time operations, finance and driver support; $100/hr engineer job is client-facing fractional CTO and stakeholder management, not a bounded build.",
         "Reddit: commission-only HVAC sales; recurring social scripts/captions asks for independent creativity without heavy AI; job-application task has no verified bounded budget or deliverable.",
         "Freelancer: sampled jobs require native-language, physical presence, specialist CAD or broad mobile work; entire Zoho backend for $10-20 is unrealistic and not worth the $20 deposit gate.",
@@ -3083,7 +3131,7 @@
       "picks": [],
       "rejects": [
         "Guru: Halloween research includes ongoing Shopify management with no bounded deliverable; full-stack directory has no budget and broad compliance requirements; webmaster is ongoing support with no budget.",
-        "PeoplePerHour: scoped website and research tasks found, but paid freelancer signup route remains dropped; \u00a350/week for 14 videos is underpriced.",
+        "PeoplePerHour: scoped website and research tasks found, but paid freelancer signup route remains dropped; £50/week for 14 videos is underpriced.",
         "Hubstaff: full-time engineering, sales, specialist SAP and ongoing video editing, not bounded quick-delivery work. Application eligibility not verified.",
         "Freelancer: sampled recent jobs did not justify the $20 deposit gate; AI-code conversion has 138 bids, maritime platform is unrealistic for $250-750, and SEO asks for a live unpaid sample.",
         "Truelancer: fetch exposed possible Django and Excel jobs but the live page was checkpointed, so scope and availability could not be verified."
@@ -3105,7 +3153,7 @@
       "picks": [],
       "rejects": [
         "Guru newest: physical CAD chalet mockup, law-enforcement reporting/records-management specialties, and UHNW researcher (personal data) are outside the bot-executable scope.",
-        "PeoplePerHour bulk SumUp product-image swaps: \u00a36 for up to 200 edits, underpriced and paid freelancer signup gate. Other recent roles need ongoing human expertise.",
+        "PeoplePerHour bulk SumUp product-image swaps: £6 for up to 200 edits, underpriced and paid freelancer signup gate. Other recent roles need ongoing human expertise.",
         "Hubstaff newest: graphic design, onsite security, appointment setting and full-time engineering roles, not bounded automated jobs; application eligibility unverified.",
         "Reddit fresh visible r/slavelabour posts were sellers offers; r/forhire yielded no usable listing.",
         "Truelancer current listing could not be inspected past security checkpoint; not counted as screened."
@@ -3129,7 +3177,7 @@
         "Guru website text change: asks to change a financial claim from $4.2B to $6.2B without substantiation; not a safe blind edit.",
         "Guru CRM import: 40,000 contacts with emails, telephone numbers and addresses; no budget shown and private-data access, so not shortlisted.",
         "Guru Shopify management: ongoing store and advertising management, not bounded work.",
-        "PeoplePerHour AI image job: 800-1,000 images for \u00a3100, unrealistic budget, plus platform paid-signup gate. Other recent jobs need ongoing specialist work.",
+        "PeoplePerHour AI image job: 800-1,000 images for £100, unrealistic budget, plus platform paid-signup gate. Other recent jobs need ongoing specialist work.",
         "Hubstaff GHL assistant: ongoing weekday EST hours, platform expertise and outbound marketing, not bounded automated work; other newest jobs were assistant, sales and social media roles.",
         "Reddit fresh feeds could not be loaded today; not counted as screened."
       ]
@@ -3150,7 +3198,7 @@
       "picks": [],
       "rejects": [
         "Guru newest: USA-only VA involves outbound contact; full-time full-stack role and 1-3 month enterprise multimodal knowledge base are not bounded bot-executable gigs.",
-        "PeoplePerHour: Next.js/Vercel AirCon site has a \u00a3390 fixed budget and a requirements PDF, but the paid freelancer signup gate makes this route non-viable under zero-upfront preference; other recent listings involve human work or account access.",
+        "PeoplePerHour: Next.js/Vercel AirCon site has a £390 fixed budget and a requirements PDF, but the paid freelancer signup gate makes this route non-viable under zero-upfront preference; other recent listings involve human work or account access.",
         "Truelancer listing hit security checkpoint, so no current direct listing could be vetted.",
         "Hubstaff newest: B2B sales, cold outreach and client-success jobs require ongoing person-to-person work; application eligibility unverified.",
         "Reddit fresh visible r/slavelabour posts were offers, including an unsafe debit-card request; r/forhire did not yield a usable listing.",
@@ -3173,7 +3221,7 @@
       "picks": [],
       "rejects": [
         "Guru newest: galvanizing plant needs stamped electrical plans; Shopify management requires hands-on ad operations and ongoing store ownership, not a bounded bot deliverable.",
-        "Truelancer: five 2,000-word posts plus a research report for \u20b9600, underpriced; video-call data entry and mobile UX redesign require live human work.",
+        "Truelancer: five 2,000-word posts plus a research report for ₹600, underpriced; video-call data entry and mobile UX redesign require live human work.",
         "PeoplePerHour newest: Android signing diagnosis, guest post placement, professional label design or media contacts, not a clear bot-executable fit; platform signup has paid annual-plan gate.",
         "Hubstaff Talent newest/search matches: ongoing social, SEO, graphic design, operations or specialist roles; no suitable bounded listing, and in-product apply eligibility unverified.",
         "Reddit fresh: r/forhire and r/slavelabour visible tasks were offers or a request to falsify dates in a PDF; latter rejected as deceptive.",
@@ -3198,7 +3246,7 @@
           "platform": "PeoplePerHour",
           "title": "Build a high converting Demolition landing page for google ads",
           "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/build-a-high-converting-demolition-landing-page-for-google-a-4523375",
-          "budget": "\u00a350-\u00a390 fixed (posted \u00a370 / ~$94)",
+          "budget": "£50-£90 fixed (posted £70 / ~$94)",
           "bids": "28",
           "client": "Stonebridge L., UK; payment verification not visible; 0 completed projects",
           "status": "dead",
@@ -3209,7 +3257,7 @@
         "PPH laptop forwarding: physical logistics, not bot-executable; verification concerns",
         "Guru AI-agent developer: scope vague (multiple future projects, no concrete deliverable)",
         "Guru marketing automation: asks for business concepts and contract generation, no concrete bot deliverable",
-        "Freelancer WordPress blank page: urgent live-site diagnosis for \u20b9600-1,500, not exceptional given $20 deposit",
+        "Freelancer WordPress blank page: urgent live-site diagnosis for ₹600-1,500, not exceptional given $20 deposit",
         "Freelancer HGZY game scraping: app has no public API and asks for a headless emulator plus live predictions for $15-25; high access/maintenance risk",
         "Freelancer chicken-crossing analytics: 10 Hz pulses alone cannot reliably identify multiple birds and direction/speed as specified",
         "Reddit fresh jobs: mostly physical testing, senior production AI role, or non-automation work; no clear fit"
@@ -3243,7 +3291,7 @@
           "platform": "Freelancer",
           "title": "Python + AI Script for Stock Summary (BSE/NSE)",
           "url": "https://www.freelancer.com/projects/ai-integration/Python-Script-for-Stock-Summary",
-          "budget": "\u20b91,500-12,500 fixed (avg bid ~\u20b98,100)",
+          "budget": "₹1,500-12,500 fixed (avg bid ~₹8,100)",
           "bids": "51",
           "client": "Payment verification not visible",
           "status": "dead",
@@ -3253,7 +3301,7 @@
           "platform": "Freelancer",
           "title": "Excel Timesheet & Payroll Tool",
           "url": "https://www.freelancer.com/projects/data-analysis/Excel-Timesheet-Payroll-Tool",
-          "budget": "\u20b912,500-37,500 fixed (avg bid ~\u20b920,000)",
+          "budget": "₹12,500-37,500 fixed (avg bid ~₹20,000)",
           "bids": "32",
           "client": "Payment verification not visible",
           "status": "dead",
@@ -3281,7 +3329,7 @@
           "platform": "Freelancer",
           "title": "Logistics Google Sheet Automation",
           "url": "https://www.freelancer.com/projects/google-sheets/Logistics-Google-Sheet-Automation",
-          "budget": "\u20b91,500-12,500 fixed",
+          "budget": "₹1,500-12,500 fixed",
           "bids": "21",
           "client": "Jaipur, member since 2018",
           "status": "dead",
@@ -3291,7 +3339,7 @@
           "platform": "Freelancer",
           "title": "Comparar Tablas Excel Grandes",
           "url": "https://www.freelancer.com/projects/data-analysis/Comparar-Tablas-Excel-Grandes",
-          "budget": "\u20ac30-250 fixed",
+          "budget": "€30-250 fixed",
           "bids": "45",
           "client": "New account",
           "status": "dead",
@@ -3301,7 +3349,7 @@
           "platform": "Freelancer",
           "title": "Google Sheets Cleanup & Automation",
           "url": "https://www.freelancer.com/projects/google-sheets/Google-Sheets-Cleanup-Automation",
-          "budget": "\u20b9750-1,250/hr",
+          "budget": "₹750-1,250/hr",
           "bids": "29",
           "client": "New account",
           "status": "dead",
