@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-01 08:14 IST",
+  "updated": "2026-12-02 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-02",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 695 unique projects, 54 keyword candidates; nothing clearly exceptional - in-lane items saturated (AI Ops & Property Automation $3-5k at 240 bids, WhatsApp Business ChatGPT reply automation GBP 20-250 at 135, Social Media Auto-Reply Chatbot $250-750 at 173), ungroundable budget ('Chatbot WhatsApp' shows USD 100,000 with no max - placeholder), niche-hardware-bound (Avaya SMDR dashboard needs an actual PBX to verify), or tiny (SEO trends platform $100-300 sprawling scope, Playwright automation INR 600-1500). Polymarket trading-signals bot ($250-750, 40 bids) rejected - real-money trading automation, not a fit. Guru pg1: line art, comics, WordPress music-studio redesign, Appian SAIL work - nothing in lane. PPH latest (sort=Latest verified): UK floral content writer, outreach coordinator, article-placement gigs, cold caller, airport-transfer site $30, charity marketing (UK-only), mobile-first PWA at placeholder $7.8K with 60 proposals, LinkedIn email-database harvesting (excluded) - nothing in lane. Reddit r/forhire new: VA (Canada), accountant (Milwaukee), videographer (El Salvador), UGC creators; r/slavelabour: video tagging, $12/mo website update, SEO specialist (explicit no-AI condition). Truelancer remains suspended (since Nov 18; resumes only on external recovery signal). No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "One tracked job died: Freelancer 40834141 (Nov 25 Claude support-bot pick) is now FROZEN at 79 bids - was HELD in review, never surfaced; no Freelancer jobs remain in tracking. Guru counts: 2121848@92 (3 premium)/Invited 1 (send before Dec 16), 2121779@128 (9 premium; send before Dec 11), 2121664@148 (11 premium)/Invited 15 (send before Dec 5)."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "AI Ops & Property Automation (#40844292, $3,000-5,000)",
+          "platform": "Freelancer",
+          "reason": "LLM-driven alerting over AWS/K8s/Prometheus plus AppFolio/Airtable automation - lane fit, but 240 bids - fully saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "Chatbot WhatsApp para Atencion Automatica (#40845633, USD 100,000 no max)",
+          "platform": "Freelancer",
+          "reason": "WhatsApp FAQ chatbot - lane fit, but budget shows USD 100,000 with no maximum (clear placeholder) and the brief is Spanish-language; budget ungroundable; $20 deposit gate applies."
+        },
+        {
+          "title": "Real-Time Call Analytics Dashboard - Avaya SMDR (#40845472, INR 12.5k-37.5k)",
+          "platform": "Freelancer",
+          "reason": "Self-hosted call-accounting dashboard - adjacent lane, but requires an actual Avaya IP Office PBX to build and verify against; cannot deliver blind; $20 deposit gate applies."
+        },
+        {
+          "title": "Polymarket & Crypto Trading Bot Signals (#40845377, $250-750)",
+          "platform": "Freelancer",
+          "reason": "Signal bot holding authenticated keys to place real trades on approval - real-money trading automation, not a fit for this pipeline."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "notes": [
@@ -264,10 +307,10 @@
           "title": "Claude AI Support Chatbot (#40834141)",
           "url": "https://www.freelancer.com/projects/ai-chatbot-development/Claude-Support-Chatbot",
           "budget": "INR 250,000-500,000 fixed (~$2.8k-5.6k)",
-          "bids": "79 bids; active as of Dec 1",
+          "bids": "79 bids; FROZEN as of Dec 2",
           "client": "Payment verification unknown; $20 deposit gate applies",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Exact lane fit: Claude-powered first-line support agent over client docs/FAQs (RAG), lightweight admin panel, embeddable website widget, WhatsApp/email hooks as phase 2. Acceptance criteria stated (85% first-line resolution, on-brand tone). Clear scope, bot-executable, premium budget, only 40 bids."
+          "status": "dead",
+          "status_note": "$20 deposit gate applies. Project frozen on Freelancer as of Dec 2. Was HELD in review - never surfaced. No proposal sent; no draft, quote or bid approved."
         }
       ],
       "rejects": [
@@ -1576,7 +1619,7 @@
           "title": "Add an OpenAI chatbot to a WooCommerce website (self-hosted, order updates, human handoff)",
           "url": "https://www.guru.com/work/detail/2121664",
           "budget": "Client Under $250 fixed; thin for the full ask, none proposed",
-          "bids": "147 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
+          "bids": "148 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
           "client": "UK, 97.8% feedback, $2,232 spent, 35 jobs posted / 12 paid, 1 outstanding invoice; payment verification unknown",
           "status": "spotted",
           "status_note": "Free board. HELD in review - not surfaced. Clean lane fit: self-hosted chatbot (no subscription fee) on a separate VPS, linked to the client's OpenAI account, answers order-status questions, transfers to live chat when the AI cannot answer, and learns from uploaded product data/catalogues. Scope-to-price mismatch is the main risk. No proposal sent; no draft, quote or bid approved."
