@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-02 08:14 IST",
+  "updated": "2026-12-03 08:16 IST",
   "days": [
+    {
+      "date": "2026-12-03",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 692 unique projects, 42 keyword candidates; nothing clearly exceptional - the best in-lane brief was #40846907 'Measured Hybrid RAG Pipeline Build -- 2' (LangChain hybrid retrieval + ChromaDB + Ollama with accuracy measurement) but it is a repost at 91 bids on a thin INR 12.5-37.5k budget; rest saturated (OpenAI support chatbot $750-1500 at 270), trading-shaped (AI forex dashboard), or tiny (Gmail-to-PDF INR 600-700, Telegram quiz bot INR 600-1500). Guru pg1: research request, illustrators, game writer, SDR, static-site deploy at 83 quotes, data entry, technical PM - nothing in lane. PPH latest (sort=Latest verified): sales callers, OnlyFans-alternative dev (on-site South Yorkshire), app tester, animation/voice-over, C# crypto trading app, Python-to-PC packaging at 41 proposals, TikTok publisher - nothing in lane. Reddit r/forhire new: TikTok growth manager, agency sales rep, B-roll travel, data entry, cloud infra engineer (India, role-shaped); r/slavelabour: lead researcher, CRM acquisition partner, sales reps. Truelancer remains suspended (since Nov 18; resumes only on external recovery signal). No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Guru counts: 2121848@94 (3 premium)/Invited 1 (send before Dec 16), 2121779@131 (9 premium; send before Dec 11), 2121664@150 (11 premium)/Invited 15 (send before Dec 5 - lapses in 2 days). No Freelancer jobs in tracking."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Measured Hybrid RAG Pipeline Build -- 2 (#40846907, INR 12.5k-37.5k)",
+          "platform": "Freelancer",
+          "reason": "Real in-lane RAG brief (LangChain hybrid dense+BM25/RRF, ChromaDB, Ollama, measured accuracy) but a repost at 91 bids on a thin INR budget - saturated, not exceptional; $20 deposit gate applies."
+        },
+        {
+          "title": "OpenAI-Powered Support Chatbot -- 2 (#40847599, $750-1500)",
+          "platform": "Freelancer",
+          "reason": "Support chatbot lane fit but 270 bids - fully saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "AI Forex Trading Dashboard (#40847397, INR 12k-25k)",
+          "platform": "Freelancer",
+          "reason": "AI signal engine for forex/commodities - real-money trading automation shape, not a fit; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "notes": [
@@ -682,7 +720,7 @@
           "title": "Async API Client & Monitor (Python/Go): async HTTP client + status polling worker",
           "url": "https://www.guru.com/work/detail/2121848",
           "budget": "Not stated (Fixed Price or Hourly)",
-          "bids": "92 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
+          "bids": "94 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
           "client": "yongsheng g, China; payment verification unknown",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Backend lane fit: clean async HTTP client (httpx/aiohttp or Go) with custom headers, payload serialization, token auth, connection pooling, timeouts, retries and proxy support; background worker polling API status with alerts; config file plus simple CLI/web status view; setup documentation. Clear scope, bot-executable, free bidding on Guru. Budget not stated - must be grounded before any quote. No proposal sent; no draft, quote or bid approved."
@@ -1052,7 +1090,7 @@
           "title": "Medical Literature AI Search tool (RAG over PubMed/Europe PMC/ClinicalTrials.gov)",
           "url": "https://www.guru.com/work/detail/2121779",
           "budget": "Client $500-1k fixed (1-3 months, potential ongoing)",
-          "bids": "128 quotes (9 premium), Invited 0, Hired 0; send before Dec 11",
+          "bids": "131 quotes (9 premium), Invited 0, Hired 0; send before Dec 11",
           "client": "Saudi Arabia; $950 spent, 100%; payment verification unknown",
           "status": "spotted",
           "status_note": "HELD in review - not surfaced. Squarely in the agentic-AI lane: automated biomedical literature search with RAG, strict source anchoring (every claim mapped to a retrieved snippet, 'Not Reported' when absent), inline citations with PMID/DOI, audit log, and three structured outputs (therapy-area digest, critical appraisal, medical-inquiry response). Python FastAPI/Flask + LangChain/LlamaIndex + vector DB + light frontend. Clear scope, realistic budget, free bidding on Guru. Heavy competition (60 quotes). No proposal sent; no draft, quote or bid approved."
@@ -1619,7 +1657,7 @@
           "title": "Add an OpenAI chatbot to a WooCommerce website (self-hosted, order updates, human handoff)",
           "url": "https://www.guru.com/work/detail/2121664",
           "budget": "Client Under $250 fixed; thin for the full ask, none proposed",
-          "bids": "148 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
+          "bids": "150 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
           "client": "UK, 97.8% feedback, $2,232 spent, 35 jobs posted / 12 paid, 1 outstanding invoice; payment verification unknown",
           "status": "spotted",
           "status_note": "Free board. HELD in review - not surfaced. Clean lane fit: self-hosted chatbot (no subscription fee) on a separate VPS, linked to the client's OpenAI account, answers order-status questions, transfers to live chat when the AI cannot answer, and learns from uploaded product data/catalogues. Scope-to-price mismatch is the main risk. No proposal sent; no draft, quote or bid approved."
