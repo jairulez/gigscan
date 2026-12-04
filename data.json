@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-03 08:16 IST",
+  "updated": "2026-12-04 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-04",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 598 unique projects, 71 keyword candidates; nothing clearly exceptional - closest in-lane briefs were 'Teach Me Customer Message Workflow' (#40849295, $250-750, 22 bids; a guided teach-me setup, not bot-executable), 'Python OpenAI Doc Q&A Assistant' (#40847963, $250-750) at 462 bids and 'Claude AI Shopify Dropshipping Automation' (#40847781, AUD 250-750) at 333 bids - saturated; rest trading-shaped (24/7 gold-analysis livestream), personal-data harvesting (High Volume People Data Scraper), academic-dishonesty (Turnitin key), commission-only referral, or tiny INR typing conversions. Guru pg1: sales trainer, lip-sync video expert, AI TikTok/IG ads, performance marketer, Morpho flash-loan script (DeFi trading-shaped), sports-betting arbitrage researcher, FB ads video, police-scenario research + fiction pair (same employer), oracle-card illustrator, SDR, static-site deploy at 115 quotes, VA/call agent - nothing in lane. PPH latest (sort=latest): business-card/flyer design, coffee e-commerce ($343 at 63 proposals), photo edit, cold-calling team (human outreach), WordPress build at 55 proposals, CAD/architecture plans, IT migration (live access), PPC UK-only, retail e-commerce at 81 proposals, Tumblr fixes at 75, employment-contract legal review, B2B mass email-list building (excluded), sports-league record book ($1K but weeks of manual sorting, pay-only-on-completion), website redesign with explicit 'No AI content' (disqualified per standing rule) - nothing in lane. Reddit r/forhire new: video editor, LoRA trainer, branded-video offers (all for-hire posts, no hiring briefs in lane); r/slavelabour: Xmas-card photoshop $40, accountability-partner offer, $1/post prepared-Reddit-posting task (astroturfing-shaped, excluded). Truelancer remains suspended (since Nov 18; resumes only on external recovery signal). Upwork not retried (login wall/throttle since Oct). No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Guru counts: 2121848@96 (3 premium)/Invited 1 (send before Dec 16), 2121779@131 (9 premium; send before Dec 11), 2121664@150 (11 premium)/Invited 15 (send before Dec 5 - lapses tomorrow). No Freelancer jobs in tracking. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Teach Me Customer Message Workflow (#40849295, $250-750)",
+          "platform": "Freelancer",
+          "reason": "Customer-message workflow brief in the automation lane at a realistic budget and only 22 bids, but the ask is a guided teach-me/setup-with-me engagement - live training shape, not bot-executable; $20 deposit gate applies."
+        },
+        {
+          "title": "Python OpenAI Doc Q&A Assistant (#40847963, $250-750)",
+          "platform": "Freelancer",
+          "reason": "Squarely in the RAG lane but 462 bids - fully saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "Claude AI Shopify Dropshipping Automation (#40847781, AUD 250-750)",
+          "platform": "Freelancer",
+          "reason": "Agentic-automation lane fit but 333 bids - saturated; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "notes": [
