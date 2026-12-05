@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-04 08:14 IST",
+  "updated": "2026-12-05 08:15 IST",
   "days": [
+    {
+      "date": "2026-12-05",
+      "notes": [
+        {
+          "type": "info",
+          "text": "1 pick today (Freelancer book interior, see picks). Freelancer API: 562 unique projects, 65 keyword candidates. The pick: #40850823 'Premium Nonfiction Book Interior Design' ($300-500, 54 bids) - 70k-word nonfiction interior for KDP/IngramSpark/B&N Press + validated EPUB 3, paid design-proof milestone, client hiring promptly; gating question is the client's explicit ask for 2-3 nonfiction interiors Jay personally designed with actual spreads. Nothing else close: trading-shaped (24/7 gold-analysis livestream), personal-data harvesting (Telegram member scrapers x2), spam-blasting (Instantly cold-email lead-gen system), training-shaped (ChatGPT executive training), monthly-hire retainer (full-stack INR 20-35k/mo), saturated (two-page WordPress refresh at 433 bids, website monitoring scraper at 351, KPI dashboard at 196), or tiny INR typing conversions. Guru pg1: CPA review, DraftKings analytics (gambling-shaped), video editor, $2/hr support, financial ghostwriter + yesterday's carryovers - nothing in lane. PPH latest: floor plans, article/backlink publishing (excluded), telemarketer/call bookers (human outreach), YouTube-subscriber promo (excluded), backlinks (excluded), B2B lead gen, coffee e-commerce repost - nothing in lane. Reddit r/forhire: for-hire offers only (Discord bots, illustrator, senior PHP engineer); r/slavelabour: brand-identity offer, Arabic promo spam, portfolio offer - nothing. Truelancer remains suspended (since Nov 18); Upwork not retried (login wall/throttle since Oct)."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Guru counts: 2121848@97 (3 premium)/Invited 1 (send before Dec 16), 2121779@132 (9 premium; send before Dec 11), 2121664@152 (11 premium)/Invited 15 (send before Dec 5 - LAPSES TODAY, still open, Hired 0). No Freelancer jobs in tracking. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [
+        {
+          "platform": "Freelancer",
+          "title": "Premium Nonfiction Book Interior Design (#40850823)",
+          "url": "https://www.freelancer.com/projects/book-design/Premium-Nonfiction-Book-Interior-Design-40850823",
+          "budget": "USD 300-500 fixed",
+          "bids": "54 bids (avg ~$463)",
+          "client": "Payment verification unknown; $20 deposit gate applies",
+          "status": "spotted",
+          "status_note": "HELD in review - not surfaced. Squarely in the book-formatting lane: 70k-word nonfiction interior, hardcover + paperback PDFs for KDP/IngramSpark/B&N Press plus reflowable EPUB 3 (linked TOC, EPUBCheck-validated), paid design-proof milestone first, client ready to hire promptly. Tight 2-day deadline (posted Dec 4 US). Gate: client explicitly wants 2-3 nonfiction interiors the freelancer personally designed, with actual interior spreads - no sample claims without Jay's confirmed portfolio. No proposal sent; no draft, quote or bid approved. $20 deposit gate applies."
+        }
+      ],
+      "rejects": [
+        {
+          "title": "Demo Chatbot AI Toko Online (#40849828, $750-1500)",
+          "platform": "Freelancer",
+          "reason": "Not a bot build: the brief is a 5-minute Indonesian-language sales demo script for pitching a chatbot to prospective clients - live presentation shape, not bot-executable; $20 deposit gate applies."
+        },
+        {
+          "title": "Build an Automated Email Lead Generation System (#40850207, EUR 250-750)",
+          "platform": "Freelancer",
+          "reason": "Instantly + Outlook + Claude cold-email pipeline - mass-outreach/blasting shape, excluded per hard filters; 80 bids; $20 deposit gate applies."
+        },
+        {
+          "title": "Website Change Monitoring Scraper (#40849471, $250-750)",
+          "platform": "Freelancer",
+          "reason": "In-lane monitoring scraper but 351 bids - fully saturated; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "notes": [
