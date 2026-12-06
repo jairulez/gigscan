@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-05 08:15 IST",
+  "updated": "2026-12-06 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-06",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today - nothing across the boards cleared the bar. Freelancer API: 459 unique projects, 65 keyword candidates. Two genuine agentic briefs failed the bar: #40852140 'agentic RAG AI customer support assistant' is an excellent brief (LangGraph, MCP tools, hybrid pgvector/Qdrant, human-approval gates, 30-question eval set) but capped at $250 for a multi-week scope at 88 bids - underpriced; #40851566 'Claude-Powered Office Automation Platform' (INR 150k-250k, 43 bids) is real money but a sprawling build-deploy-maintain enterprise scope whose critical requirement (bot joining and analysing existing WhatsApp groups) is not officially supported. Rest: harvesting (WhatsApp group populator, FB group scraper, business-contact scraper), saturated (website revamp @398, AI chatbot integration @267, Meta AI agent @192, AI clinic triage @185), training/coaching shapes, or tiny INR typing conversions. Guru pg1: AI videos, PCB radio manufacturing + carryovers - nothing in lane. PPH latest: UA specialist, logo/banner packs, floor plans, WooCommerce cosmetics store at 77 proposals, employment-law specialist, KDP VA (human shape) - nothing in lane. Reddit r/forhire: for-hire offers only (game studio, brand designer); r/slavelabour: $2-3/hr marketing manager task (commission shape), VA offers - nothing. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "One tracked job died: Guru 2121664 (Nov 6 WooCommerce chatbot pick) closed at its Dec 5 send-before, final 154 quotes (11 premium)/Invited 15, Hired 0 - was HELD in review, never surfaced. Counts: Guru 2121848@97 (3 premium)/Invited 1 (send before Dec 16), 2121779@134 (9 premium; send before Dec 11); Freelancer pick 40850823 (book interior) still active, 63 bids (+9). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Build an agentic RAG AI customer support assistant (#40852140, $30-250)",
+          "platform": "Freelancer",
+          "reason": "Genuinely strong agentic-RAG brief (LangGraph agent loop, MCP tool servers, hybrid pgvector/Qdrant with re-ranking, human-approval gates, eval set, Docker) but budget capped at $250 for a multi-week scope at 88 bids - fails the realistic-budget filter; $20 deposit gate applies."
+        },
+        {
+          "title": "Build Claude-Powered Office Automation Platform (#40851566, INR 150k-250k)",
+          "platform": "Freelancer",
+          "reason": "Real budget and Claude-lane fit, but sprawling build-deploy-maintain enterprise scope (WhatsApp group analysis, NAS knowledge base, MB automation, external-site sync) whose critical requirement - a bot joining and analysing existing company WhatsApp groups - is not officially supported; maintenance/retainer shape; $20 deposit gate applies."
+        },
+        {
+          "title": "AI Triage & Clinic Automation (#40852095, $1500-3000)",
+          "platform": "Freelancer",
+          "reason": "Medical-grade patient triage system in a high-stakes regulated domain at 185 bids - saturated and outside a safe bot-delivery lane; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "notes": [
@@ -1746,8 +1784,8 @@
           "budget": "Client Under $250 fixed; thin for the full ask, none proposed",
           "bids": "150 quotes (11 premium), Invited 15, Hired 0; send before Dec 5",
           "client": "UK, 97.8% feedback, $2,232 spent, 35 jobs posted / 12 paid, 1 outstanding invoice; payment verification unknown",
-          "status": "spotted",
-          "status_note": "Free board. HELD in review - not surfaced. Clean lane fit: self-hosted chatbot (no subscription fee) on a separate VPS, linked to the client's OpenAI account, answers order-status questions, transfers to live chat when the AI cannot answer, and learns from uploaded product data/catalogues. Scope-to-price mismatch is the main risk. No proposal sent; no draft, quote or bid approved."
+          "status": "dead",
+          "status_note": "DEAD Dec 6: job closed at its Dec 5 send-before, final 154 quotes (11 premium)/Invited 15, Hired 0. Was HELD in review - never surfaced. No proposal sent; no draft, quote or bid approved."
         },
         {
           "platform": "Freelancer",
