@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-06 08:14 IST",
+  "updated": "2026-12-07 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-07",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 504 unique projects, 54 keyword candidates; nothing clearly exceptional. Closest: 'Real Estate AI Lead Automation' (#40853513, $750-1500) at 189 bids and 'GoHighLevel CRM AI for Real Estate' (#40853337, $750-1500) at 104 - saturated; a Spanish WhatsApp FAQ bot (#40853487, $250-750) at 64 bids with a Spanish-language deliverable; rest harvesting (WhatsApp/FB group promoters), placeholder budgets (EU sales agents at a fake $100k), anti-tamper licensing work, saturated shopping-cart automation reposts (@101-126), or tiny INR typing mills. Guru pg1: one agentic-adjacent new brief - 'GoHighLevel .ai agent and workflow' (2122189, US employer with $197k spent, 20 quotes) but it is GHL-platform consulting with Meta ads feedback loops, budget unstated, a W9-for-US note and a working-example portfolio gate - not a clean bot-executable build; rest: HR coordination UAE, book marketer, video editors, outsourcing-partner retainer, arbitrage (trading), UI/UX SaaS at 98 quotes - nothing in lane. PPH latest: point-cloud 3D modelling, UK accountant, founder secretary, app conversion, TikTok video editing + carryovers - nothing in lane. Reddit r/forhire: for-hire offers only; r/slavelabour: VA offers, a $100k AI-hacking prize-pool ad (competition, excluded) - nothing. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Guru 2121848@98 (3 premium)/Invited 1 (send before Dec 16), 2121779@135 (9 premium; send before Dec 11); Freelancer pick 40850823 (book interior) still active, 65 bids (+2). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "GoHighLevel .ai agent and workflow (Guru 2122189, fixed price unstated)",
+          "platform": "Guru",
+          "reason": "Agentic-adjacent but platform consulting, not a clean build: configure the client's live GoHighLevel workflows/calendars/AI booking agent plus Meta lookalike feedback loops; budget unstated, 'W9 Required for U.S.' note, and a real-life working-example portfolio gate. Free bidding but not bot-executable in Jay's lane."
+        },
+        {
+          "title": "Real Estate AI Lead Automation (#40853513, $750-1500)",
+          "platform": "Freelancer",
+          "reason": "In-lane automation brief but 189 bids - fully saturated; $20 deposit gate applies."
+        },
+        {
+          "title": "Asistente WhatsApp para Preguntas Frecuentes (#40853487, $250-750)",
+          "platform": "Freelancer",
+          "reason": "WhatsApp FAQ bot lane fit but the deliverable is Spanish-language and already at 64 bids; $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "notes": [
