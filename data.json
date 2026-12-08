@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-07 08:14 IST",
+  "updated": "2026-12-08 08:16 IST",
   "days": [
+    {
+      "date": "2026-12-08",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 766 unique projects (of 771 total), 30 keyword candidates; nothing clearly exceptional. Closest in-lane: 'Experienced AI / LLM Specialist & Long-Term Technology Partner' (#40855105, EUR 750-1500, 85 bids) is a long-term partner/retainer shape - excluded; 'Build In-House Productivity Agent' (#40854060, AUD 250-750) already at 289 bids; 'Creating Chatbot for Hotel' (#40854401, $30-250) at 317 bids. Rest: saturated Shopify/WooCommerce builds (@170-414), cold-email setup at INR 600-1500, lead-gen VA and Facebook-group posting (human outreach), WhatsApp marketing, wedding video. Guru pg1: 6 new since yesterday, all rejected - 'Copilot AI Services' (2122203, M365 Copilot user training + workflow consulting, 40 quotes) and 'AI Training Assistant - AI Data Training' (2122200, data annotation/content review, 12 quotes) are human training work; 'website' (2122195, under $250, 114 quotes) is a course site with gated video plus CD sales at a tiny budget; lead-generator (2122193) is per-lead commission sales; WP upgrade (2122178) at 171 quotes; Brussels Paper (2122171) is editing, 2 already hired. PPH latest: SAP/Excel reconciliation, shoe retouching, book cover art (explicit no-AI), white-label web maintenance + SEO, UK solicitor/legal drafting, telesales, 3D file - nothing bot-executable in lane. Reddit r/forhire: one [Hiring] (low-code dev, Wilmington DE on-site) + for-hire offers; r/slavelabour: offer posts only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Guru 2121848@99 (3 premium)/Invited 1 (send before Dec 16), 2121779@135 (9 premium; send before Dec 11); Freelancer pick 40850823 (book interior) still active, 66 bids (+1, bid window closes ~Dec 10). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Copilot AI Services (Guru 2122203, fixed or hourly)",
+          "platform": "Guru",
+          "reason": "Microsoft Copilot specialist role: train users and implement workflow automation across the client's live M365 stack (Teams/SharePoint/Power Automate) for an MSP's clients - consulting/training, not a bot-executable build. 40 quotes already."
+        },
+        {
+          "title": "AI Training Assistant - AI Data Training (Guru 2122200, Canada)",
+          "platform": "Guru",
+          "reason": "Human data-annotation/content-review work to train the client's AI systems, not building anything. Not in Jay's lane."
+        },
+        {
+          "title": "Experienced AI / LLM Specialist & Long-Term Technology Partner (#40855105, EUR 750-1500)",
+          "platform": "Freelancer",
+          "reason": "Real budget and AI lane, but it is a long-term technology-partner retainer shape - excluded (not bot-executable delivery). $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "notes": [
