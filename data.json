@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-08 08:16 IST",
+  "updated": "2026-12-09 08:13 IST",
   "days": [
+    {
+      "date": "2026-12-09",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing across the boards cleared the bar. Freelancer API: 745 unique projects (of 750 total), 44 keyword candidates; nothing clearly exceptional. Closest: 'Adobe InDesign Publication Layout Expert' (#40857194, $250-750, up to 100 pages) is in Jay's document lane but already at 107 bids; 'Build Two Websites With Zoho Integration' (#40856545, GBP 3000-5000) is a WordPress-to-Rust migration out of lane and at 298 bids; 'AI Agents and Automation Specialist' (#40856200) is a UK consultancy hiring ongoing at $2-8/hr; 'Agentic AI Chatbot' (#40855741, INR 600-1500) and 'Order Automation System' (#40856228, INR 1000-3000) at token budgets. Rest: saturated Shopify/WP builds, WhatsApp bulk-blast/spam (excluded), social-feed scraping, lead-list scraping, training/course shapes, VAs. Guru pg1: 7 new, all rejected - 'Web application developer' (2122230, $500-1k, 86 quotes) is a confidential app with vague scope; 'React, SQL Server, IIS, PHP, MySQL Dev' (2122237, 5 quotes) is an enterprise POS stack with unstated budget; davidmattingly.com revisions (2122226) is addressed to a specific past freelancer; Flash Loan Developer (2122225) is crypto; packaging design, sports animation, HR/finance ops. PPH latest: AI operations consultant (consulting), HMRC filings, substack marketing, VA/sales roles, UI/UX Figma, article placements - nothing bot-executable in lane. Reddit r/forhire: for-hire offers + stickies only; r/slavelabour: VA offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no drafts, quotes or bids approved."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Guru 2121848@101 (3 premium)/Invited 1 (send before Dec 16), 2121779@135 (9 premium; send before Dec 11); Freelancer pick 40850823 (book interior) still active, 66 bids (flat, bid window closes ~Dec 10). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Adobe InDesign Publication Layout Expert (#40857194, $250-750)",
+          "platform": "Freelancer",
+          "reason": "In Jay's book/document lane (up to 100 pages, immediate need) but already at 107 bids - saturated, not clearly exceptional; $20 deposit gate applies."
+        },
+        {
+          "title": "Web application developer (Guru 2122230, $500-1k)",
+          "platform": "Guru",
+          "reason": "Confidential web app with 'privacy-focused verification' - vague scope, budget thin against 86 quotes. Not a clear, bot-executable brief."
+        },
+        {
+          "title": "AI Agents and Automation Specialist (#40856200, $2-8/hr)",
+          "platform": "Freelancer",
+          "reason": "UK AI consultancy hiring ongoing agent builders at $2-8/hr - ongoing-hire shape at an exploitative rate, 254 bids. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "notes": [
