@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-09 08:13 IST",
+  "updated": "2026-12-10 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-10",
+      "notes": [
+        {
+          "type": "info",
+          "text": "1 pick (held, not surfaced): 'n8n Claude Business Automation Setup' (#40859084, INR 37,500-75,000) - clear agentic-automation scope, 47 bids, Indore preferred. Draft proposal below for Jay's review. $20 deposit gate applies. Freelancer API: 728 unique projects (of 734 total), 40 keyword candidates. Other in-lane but rejected: 'Format Word Book for Kindle' (#40858689, GBP 20-250, 85-page Word to KDP EPUB, 88 bids - thin budget and saturated), 'AI-Powered Recruitment Workflow Automation' (#40857698, EUR 250-750, 234 bids), 'Build AI Website Chatbot Side Hustle' (#40858122, GBP 1500-3000, 353 bids, vague 'side business' shape), 'Screenpipe/Make.com/Gmail automation' (#40858643, AnyDesk remote session - not bot-executable), 'Senior WordPress Engineer / AI Agent Integration' (#40858758, $10-11/hr, hourly 108 bids), 'Simple AI PDF Chatbot' (#40857459, INR 1500-12500, 164 bids). Rest: saturated Shopify/WP builds, WhatsApp blast/promo spam (excluded), lead-list scraping and cold-outreach roles, VAs. Guru pg1: 2 new - 'Modern Responsive Website Redesign' (2122250, restaurant site, under $250, 19 quotes) and 'Develop website with AI maths features' (2122248, $250-500, handwritten-maths checker, 24 quotes) - both thin budget for the build. PPH latest: UK phone VA, HMRC filings, recruitment researcher, InDesign artworker rebrand, WordPress 1-pagers, LinkedIn outreach, article placements - nothing bot-executable in lane. Reddit r/forhire: one [For Hire] frontend post, no [Hiring]; r/slavelabour: offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked jobs died today. Counts: Guru 2121848@102 (3 premium)/Invited 1 (send before Dec 16), 2121779@135 (9 premium; send before Dec 11); Freelancer pick 40850823 (book interior) still active, 68 bids (+2, 7-day bid window closes ~Dec 11). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [
+        {
+          "platform": "Freelancer",
+          "title": "n8n Claude Business Automation Setup (#40859084)",
+          "url": "https://www.freelancer.com/projects/automation/Claude-Business-Automation-Setup",
+          "budget": "INR 37,500-75,000 fixed (approx $445-890); $20 deposit gate applies",
+          "bids": 47,
+          "client": "India (Indore preferred), posted 10 Dec 07:03 IST, payment verification unknown",
+          "status": "spotted",
+          "status_note": "HELD in review - not surfaced. Draft proposal and proposed price (INR 45,000 for the first setup) awaiting Jay's exact-text + price approval before any bid."
+        }
+      ],
+      "rejects": [
+        {
+          "title": "Format Word Book for Kindle (#40858689, GBP 20-250)",
+          "platform": "Freelancer",
+          "reason": "In Jay's document lane (85-page Word to KDP EPUB) but 88 bids and a budget ceiling too low for the work; not clearly exceptional. $20 deposit gate applies."
+        },
+        {
+          "title": "AI-Powered Recruitment Workflow Automation (#40857698, EUR 250-750)",
+          "platform": "Freelancer",
+          "reason": "In-lane ATS + WhatsApp + CV parsing automation, but 234 bids - fully saturated. $20 deposit gate applies."
+        },
+        {
+          "title": "Develop website with AI maths features (Guru 2122248, $250-500)",
+          "platform": "Guru",
+          "reason": "Handwritten-maths OCR checker build; budget thin for the scope and 24 quotes already. Not a clean fit."
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "notes": [
