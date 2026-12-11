@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 08:14 IST",
+  "updated": "2026-12-11 08:16 IST",
   "days": [
     {
       "date": "2026-12-11",
@@ -66,8 +66,8 @@
           "budget": "INR 37,500-75,000 fixed (approx $445-890); $20 deposit gate applies",
           "bids": 47,
           "client": "India (Indore preferred), posted 10 Dec 07:03 IST, payment verification unknown",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Draft proposal and proposed price (INR 45,000 for the first setup) awaiting Jay's exact-text + price approval before any bid."
+          "status": "dead",
+          "status_note": "DROPPED 11 Dec 2026. Lead shared with Jay 10 Dec 10:35 AM with the draft proposal offered; no reply by 7:00 PM, so main closed it out. Do not surface again. Bid window would have closed 17 Dec; never bid, nothing sent."
         }
       ],
       "rejects": [
@@ -267,8 +267,8 @@
           "budget": "USD 300-500 fixed",
           "bids": "54 bids (avg ~$463)",
           "client": "Payment verification unknown; $20 deposit gate applies",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Squarely in the book-formatting lane: 70k-word nonfiction interior, hardcover + paperback PDFs for KDP/IngramSpark/B&N Press plus reflowable EPUB 3 (linked TOC, EPUBCheck-validated), paid design-proof milestone first, client ready to hire promptly. Tight 2-day deadline (posted Dec 4 US). Gate: client explicitly wants 2-3 nonfiction interiors the freelancer personally designed, with actual interior spreads - no sample claims without Jay's confirmed portfolio. No proposal sent; no draft, quote or bid approved. $20 deposit gate applies."
+          "status": "dead",
+          "status_note": "DROPPED 11 Dec 2026 - never surfaced to Jay, 7-day bid window closed today, dies un-bid. Portfolio-sample gate was never cleared. Do not re-surface."
         }
       ],
       "rejects": [
@@ -1049,7 +1049,7 @@
           "bids": "94 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
           "client": "yongsheng g, China; payment verification unknown",
           "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Backend lane fit: clean async HTTP client (httpx/aiohttp or Go) with custom headers, payload serialization, token auth, connection pooling, timeouts, retries and proxy support; background worker polling API status with alerts; config file plus simple CLI/web status view; setup documentation. Clear scope, bot-executable, free bidding on Guru. Budget not stated - must be grounded before any quote. No proposal sent; no draft, quote or bid approved."
+          "status_note": "HELD in review - not surfaced. Backend lane fit (async HTTP client, polling worker, alerts, config + CLI/web status view), free bidding on Guru, budget not stated so it must be grounded before any quote. Still open at 102 quotes / 3 premium / Invited 1 / 0 hired, send before Dec 16. Per main 11 Dec: stays held, re-check 15 Dec, not before."
         },
         {
           "platform": "Guru",
