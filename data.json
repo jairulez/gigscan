@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-10 08:14 IST",
+  "updated": "2026-12-11 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-11",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing cleared the bar. Freelancer API: 767 unique projects (of 773 total), 41 keyword candidates. Closest in-lane: 'AI Workflow Automation Specialist' (#40860279, $750-1500, 134 bids) - court default/judgment search feeding Outlook + Excel for MCA underwriting, so both saturated and a records-harvesting shape; 'Pabbly Automation for EdTech Funnel' (#40859941, INR 12,500-37,500, 44 bids) - 13 automation use cases across 2 phases against a small budget; 'Cross-Platform PDF Chatbot' (#40859639, INR 37,500-75,000, 94 bids); 'Claude AI Video Automation APP' (#40860769, INR 12,500-37,500, 22 bids) - demo-of-your-work gate and thin budget; 'Senior HighLevel implementer with WhatsApp API' (#40860493, $1000-3000, 130 bids) - platform implementation, saturated. Rest: saturated WordPress/Shopify work, Claude team-seat buying/joining (not work), lead-gen commission roles, book formatting at INR 1,500-12,500, InDesign piecework at 136 bids. Guru pg1: 4 new - FishPilotPro web app updates (2122256, 83 quotes, maintenance of an existing site), video editor, account manager, storyboard artist - nothing in lane. PPH latest: AI-assisted development oversight at $85, motion graphics, copywriting, WP fixes, Etsy/FB ads, Wikipedia article, EMR configuration - nothing bot-executable in lane. Reddit r/forhire: one [HIRING] part-time remote and one [FOR HIRE] post; r/slavelabour: offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Deadline day: Guru 2121779 (Medical Literature AI Search tool) reaches its Dec 11 send-before today, still open at 135 quotes/9 premium/0 invited/0 hired - it closes today un-bid, held and never surfaced. Guru 2121848 still open at 102 quotes/3 premium/Invited 1, send before Dec 16. Freelancer pick 40850823 (book interior) is still active at 69 bids (+1) with its 7-day bid window closing today. Freelancer pick 40859084 (n8n + Claude automation) still active at 84 bids (+37 in 24h). No tracked job has died. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "AI Workflow Automation Specialist (#40860279, $750-1500)",
+          "platform": "Freelancer",
+          "reason": "Real budget but 134 bids, and the work is court default/judgment record searching feeding an MCA underwriting pipeline - a records-harvesting shape on top of saturation. $20 deposit gate applies."
+        },
+        {
+          "title": "Pabbly Automation for EdTech Funnel (#40859941, INR 12,500-37,500)",
+          "platform": "Freelancer",
+          "reason": "In-lane WhatsApp + email funnel automation, but 13 use cases over 2 phases against a INR 12.5-37.5k budget and 44 bids - scope-to-budget mismatch. $20 deposit gate applies."
+        },
+        {
+          "title": "Claude AI Video Automation APP (#40860769, INR 12,500-37,500)",
+          "platform": "Freelancer",
+          "reason": "Agentic lane but requires a personal work demo Jay has not verified, and the budget is thin for a video-generation app build; 22 bids. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "notes": [
