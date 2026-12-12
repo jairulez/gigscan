@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-11 08:18 IST",
+  "updated": "2026-12-12 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-12",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing cleared the bar. Freelancer API: 698 unique projects, 45 keyword candidates. Closest in-lane, all rejected: 'AI Automation Agent Development' (#40862281, $30-250, 153 bids, long-term collaboration with a Thai windows/doors firm); 'AI lead generation system' (#40861495, INR 37,500-75,000, 91 bids, deploy on the client's own servers); 'Architect Local Hybrid AI Ecosystem' (#40860955, $15-25/hr, 192 bids, hourly architecture role); 'CTO for AI Game Platform' (#40862053, $20k-50k, 89 bids, executive hire not a build); document work thin and saturated - 'Recreate Luxury Print-Ready User Manual' (#40861501, $50-150, 188 bids), 'Rebuild Six-Page Editable InDesign File' (#40861188, INR 750-1250), nonprofit member handbook (#40861304, $10-11/hr). Rest: WordPress/Shopify repairs and builds at 200-360 bids, WhatsApp reply/VA work, lead-list scraping and commission lead-gen, OpenAI/Claude capacity reselling. Guru pg1: 4 new - 'Create AI app to process videos' (2122269, pottery turntable videos: trim to 60s, 30s playback, rotate, remove background; budget unstated, 59 quotes, W9 for US), Android Penpal app (2122272, $250-500, 29 quotes), manuscript redrafting, SAP ABAP. PPH latest: CIC registration, outbound calling team, ghostwriting, Google Ads, Shopify store, sports prediction app, photo editing, video editing, physical device setup in the US - nothing bot-executable in lane. Reddit r/forhire: WP hosting/maintenance retainer for a nonprofit (up to $1,500/yr), VA role, German-language video speakers, a WhatsApp notification blast, Fortnite footage, market analyst, video editors - nothing in lane; r/slavelabour: offer posts only. Access note: web_fetch returned SOURCE_NOT_AVAILABLE for PPH and HTTP 403 for Reddit today, so both were read in the browser instead. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Guru 2121779 is DEAD - closed at its Dec 11 send-before, final 135 quotes (9 premium), 0 hired; marked dead today. Guru 2121848 stays held, not re-checked today per main's instruction to look again on Dec 15 (last known 102 quotes / 3 premium / Invited 1 / 0 hired, send before Dec 16). 40859084 and 40850823 remain dead/dropped as recorded 11 Dec. No other tracked job moved. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Create AI app to process videos (Guru 2122269)",
+          "platform": "Guru",
+          "reason": "Video pipeline work (trim to 60s, 30s speed-up, rotate, background removal at full resolution) but the budget is unstated and 59 quotes are already in; background removal on hundreds of clips is a heavy CV build for an unknown price."
+        },
+        {
+          "title": "AI Automation Agent Development (#40862281, $30-250)",
+          "platform": "Freelancer",
+          "reason": "Agentic lane but a $30-250 budget against a long-term agent build, already at 153 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "AI lead generation system (#40861495, INR 37,500-75,000)",
+          "platform": "Freelancer",
+          "reason": "Budget fits the lane but the brief is thin (deploy an AI system on the client's own servers for their clients) and it is at 91 bids. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "notes": [
@@ -1418,8 +1456,8 @@
           "budget": "Client $500-1k fixed (1-3 months, potential ongoing)",
           "bids": "131 quotes (9 premium), Invited 0, Hired 0; send before Dec 11",
           "client": "Saudi Arabia; $950 spent, 100%; payment verification unknown",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Squarely in the agentic-AI lane: automated biomedical literature search with RAG, strict source anchoring (every claim mapped to a retrieved snippet, 'Not Reported' when absent), inline citations with PMID/DOI, audit log, and three structured outputs (therapy-area digest, critical appraisal, medical-inquiry response). Python FastAPI/Flask + LangChain/LlamaIndex + vector DB + light frontend. Clear scope, realistic budget, free bidding on Guru. Heavy competition (60 quotes). No proposal sent; no draft, quote or bid approved."
+          "status": "dead",
+          "status_note": "DEAD 12 Dec 2026 - job closed on Guru at its Dec 11 send-before, final 135 quotes (9 premium), 0 invited, 0 hired. Never surfaced, never bid; closed out with main on 11 Dec."
         }
       ],
       "rejects": [
