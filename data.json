@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-12 08:14 IST",
+  "updated": "2026-12-13 08:13 IST",
   "days": [
+    {
+      "date": "2026-12-13",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today (Sunday, thin board) - nothing cleared the bar. Freelancer API: 586 unique projects, 25 keyword candidates, none exceptional. Closest: 'Deploy Google AI Website Chat Agent' (#40863235, INR 1,250-2,500, 80 bids) - client already built the agent and only wants it wired to a Google surface, budget is token; 'Claude Business Development Mapping' (#40862679, budget not stated, 46 bids) - vague mapping task; 'LLM Data Annotation Specialist' (#40863574, $250-750, 80 bids) - human annotation, not a build; 'Hotel Scraper Development' (#40862856, INR 5,000-25,000, 76 bids) - scraping Booking.com and MakeMyTrip, against those sites' terms. Rest: saturated WordPress/Shopify work (250-300 bids), Klaviyo/ads/SEO roles, WhatsApp reply VAs, lead-gen commission roles, NFT marketplace build at 279 bids. Guru pg1: 3 new since yesterday - movie poster design, a 'diet accountability' post, manuscript redrafting - none in lane; the AI video-processing job (2122269) and Android penpal app (2122272) were already reviewed and rejected yesterday. PPH latest: press release distribution, Klaviyo CRM setup (51 proposals), an Excel attendance tracker, an Android/MDM integration contract in Surrey, ghostwriting, Google Ads - nothing bot-executable in lane. Reddit r/forhire: [Hiring] web dev for my site (vague), data research assistant, affiliate marketers on commission, SEO specialist - nothing in lane; r/slavelabour: offer posts only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked job moved today. Guru 2121848 stays held and is not re-checked until Dec 15 per main (last known 102 quotes / 3 premium / Invited 1 / 0 hired, send before Dec 16). Guru 2121779 remains dead (closed 11 Dec at 135 quotes, 0 hired). 40859084 and 40850823 remain dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Deploy Google AI Website Chat Agent (#40863235, INR 1,250-2,500)",
+          "platform": "Freelancer",
+          "reason": "Agent is already built by the client; the job is a small wiring task priced at roughly $15-30 against 80 bids. The $20 deposit gate would exceed the budget."
+        },
+        {
+          "title": "LLM Data Annotation Specialist (#40863574, $250-750)",
+          "platform": "Freelancer",
+          "reason": "Human annotation and SME review work to train the client's model, not a build; 80 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "Hotel Scraper Development (#40862856, INR 5,000-25,000)",
+          "platform": "Freelancer",
+          "reason": "Scraping Booking.com and MakeMyTrip at scale conflicts with those platforms' terms - excluded under the shady-work filter. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "notes": [
