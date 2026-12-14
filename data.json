@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-13 08:13 IST",
+  "updated": "2026-12-14 08:13 IST",
   "days": [
+    {
+      "date": "2026-12-14",
+      "notes": [
+        {
+          "type": "info",
+          "text": "1 pick (held, not surfaced): 'Automate BPO Data and Documents' (#40864271, AUD 750-1,500) - AI agents to ingest emails, PDFs and scanned forms, extract fields into Excel/Google Sheets and a CRM, with reporting and handover documentation. Clear scope, real budget, squarely in the agentic lane, 109 bids. $20 deposit gate applies; payment verification unknown. Freelancer API: 641 unique projects, 32 keyword candidates. Other in-lane rejects: 'AI WhatsApp & Instagram Sales Agent' (#40864609, INR 12,500-37,500, 82 bids) - a full omnichannel sales agent (WhatsApp Cloud API, Instagram DMs, 4 languages, WooCommerce search, photo search, CRM, MCP server, admin panel) for a budget that only covers a feasibility report, and the application gate demands a live WhatsApp AI agent Jay has not verified; 'Secure n8n VPS Deployment' (#40864911, $30-250, 116 bids) - explicitly a Linux security job, not workflow work, and thin for a 10-step hardening runbook; 'Connect MCP to OpenAI Chatbot' (#40865009, $250-750, 152 bids) and 'Connect MCP to AI Chatbot' (#40864793, $250-750, 88 bids) - saturated; 'Launch My Company CRM Securely' (#40865090, $750-1,500, 169 bids); 'Senior MCP and Agentic Commerce Developer' (#40864963, $15-80/hr, 155 bids). Rest: saturated Shopify/WordPress work, Lovable-to-WordPress migrations, cold email, dropshipping research, cover-file edits. Guru pg1: 3 new - Drake Tax 990 prep, a website-plus-social-media setup, a virtual assistant - none in lane. PPH latest: business community manager, architectural technologist, comic illustrator, tutor content creators, an Excel attendance tracker - nothing bot-executable in lane. Reddit r/forhire: one [Hiring] for craft/product designers at a gifting brand; r/slavelabour: offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "No tracked job moved today. Guru 2121848 is due for its Dec 15 re-check tomorrow, not today (last known 102 quotes / 3 premium / Invited 1 / 0 hired, send before Dec 16 - one day after the re-check). Guru 2121779 remains dead (closed 11 Dec). 40859084 and 40850823 remain dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [
+        {
+          "platform": "Freelancer",
+          "title": "Automate BPO Data and Documents (#40864271)",
+          "url": "https://www.freelancer.com/projects/ai-agents/Automate-BPO-Data-Documents",
+          "budget": "AUD 750-1,500 fixed (approx $500-1,000); $20 deposit gate applies",
+          "bids": 109,
+          "client": "BPO operator; posted 13 Dec 17:20 IST; bid window closes ~20 Dec; payment verification unknown",
+          "status": "spotted",
+          "status_note": "HELD in review - not surfaced. Draft proposal and proposed price (AUD 1,250 for the first document type end to end) awaiting Jay's exact-text + price approval before any bid. Report sent to main 14 Dec; 24h re-ping due 15 Dec naming the ~20 Dec closing."
+        }
+      ],
+      "rejects": [
+        {
+          "title": "AI WhatsApp & Instagram Sales Agent (#40864609, INR 12,500-37,500)",
+          "platform": "Freelancer",
+          "reason": "Scope is a full omnichannel sales agent (WhatsApp Cloud API, Instagram DMs, four languages, WooCommerce search, photo search, CRM, MCP server, admin panel, training) against a budget that covers only a feasibility report, and the application gate demands a live WhatsApp AI agent Jay has not verified. $20 deposit gate applies."
+        },
+        {
+          "title": "Secure n8n VPS Deployment (#40864911, $30-250)",
+          "platform": "Freelancer",
+          "reason": "Explicitly a Linux server-security job rather than workflow building, 10 hardening steps including VPN, backups and a live restore test, for $30-250 and 116 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "Connect MCP to OpenAI Chatbot (#40865009, $250-750)",
+          "platform": "Freelancer",
+          "reason": "In-lane MCP integration but 152 bids - fully saturated; the sibling post (#40864793) sits at 88. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "notes": [
