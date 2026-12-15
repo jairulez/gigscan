@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-14 08:13 IST",
+  "updated": "2026-12-15 08:13 IST",
   "days": [
+    {
+      "date": "2026-12-15",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today - nothing cleared the bar. Freelancer API: 773 unique projects, 30 keyword candidates. In-lane rejects: 'Set Up Email & WhatsApp Automation for a D2C Pet Food Brand' (#40865873, INR 37,500-75,000, 84 bids) - the scope is sound but it asks for a monthly retainer for ongoing management and examples of past D2C flows, so it is a retainer shape Jay cannot take on under the delivery bar; 'Amazon KDP EPUB Formatting' (#40866800, $250-750, 88 bids) - document lane but saturated; 'WhatsApp Chatbot for English Course' (#40866358, $30-250, 121 bids) and its twin (#40866304, 77 bids) - thin budget; 'Scrape Public Website Listings' (#40866267, $30-250, 237 bids); web app penetration testing (#40866646) is out of lane. Rest: saturated Shopify/WordPress work at 300-560 bids, Lovable migrations, UGC ad creation, email/ads/SEO roles. Guru pg1: 4 new - a React/SQL/IIS/PHP repost (2122300), appointment setter, a lead-generator ad, graphic designer - none in lane. PPH: AI chatbot ecommerce post (38 proposals, no budget), a LinkedIn CSV email-harvesting request (excluded - personal-data harvesting), newsletter design, a FinTech dev role, logo/comic work - nothing bot-executable in lane. Reddit r/forhire: SAT tutors, a program manager role, a paid-to-post ad; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Guru 2121848 re-checked today as instructed: still open and unchanged at 102 quotes (3 premium), Invited 1, Hired 0, and its send-before is tomorrow 16 Dec. Held, not surfaced, nothing drafted. Freelancer pick 40864271 (BPO automation, AUD 750-1,500) remains held; 24h re-ping sent to main today naming the ~20 Dec closing. Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Set Up Email & WhatsApp Automation for a D2C Pet Food Brand (#40865873, INR 37,500-75,000)",
+          "platform": "Freelancer",
+          "reason": "Good lane and budget, but it is a retainer engagement (initial setup plus monthly management) and asks for past D2C flow examples Jay has not verified - retainer shapes are excluded. $20 deposit gate applies."
+        },
+        {
+          "title": "Amazon KDP EPUB Formatting (#40866800, $250-750)",
+          "platform": "Freelancer",
+          "reason": "Document lane but a simple text-only EPUB conversion at 88 bids - not clearly exceptional. $20 deposit gate applies."
+        },
+        {
+          "title": "AI chatbot ecommerce project (PeoplePerHour, 38 proposals)",
+          "platform": "PeoplePerHour",
+          "reason": "One-line brief with no scope or budget published; nothing to price or assess."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "notes": [
