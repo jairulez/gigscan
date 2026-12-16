@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 08:13 IST",
+  "updated": "2026-12-16 23:49 IST",
   "days": [
     {
       "date": "2026-12-16",
@@ -10,7 +10,7 @@
         },
         {
           "type": "warn",
-          "text": "Guru 2121848 reaches its Dec 16 send-before today, still open at 102 quotes (3 premium), Invited 1, Hired 0 - it closes un-bid today and will be marked dead tomorrow unless it closes earlier. Freelancer pick 40864271 (BPO automation, AUD 750-1,500) is still active but now at 129 bids (+20 in 24h) with its window closing ~20 Dec; held, not surfaced, second 24h re-ping sent to main today. Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+          "text": "Guru 2121848 reaches its Dec 16 send-before today, still open at 102 quotes (3 premium), Invited 1, Hired 0 - it closes un-bid today and will be marked dead tomorrow unless it closes earlier. Freelancer pick 40864271 (BPO automation, AUD 750-1,500) was surfaced to Jay on 15 Dec 10:35 and followed up 16 Dec 11:26 with no reply; still active at 131 bids and bidding closes Sun 20 Dec at about 16:50 IST (live countdown read 16 Dec 23:47). Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
         }
       ],
       "boards": [
@@ -48,7 +48,7 @@
         },
         {
           "type": "warn",
-          "text": "Guru 2121848 re-checked today as instructed: still open and unchanged at 102 quotes (3 premium), Invited 1, Hired 0, and its send-before is tomorrow 16 Dec. Held, not surfaced, nothing drafted. Freelancer pick 40864271 (BPO automation, AUD 750-1,500) remains held; 24h re-ping sent to main today naming the ~20 Dec closing. Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+          "text": "Guru 2121848 re-checked today as instructed: still open and unchanged at 102 quotes (3 premium), Invited 1, Hired 0, and its send-before is tomorrow 16 Dec. Held, not surfaced, nothing drafted. Freelancer pick 40864271 (BPO automation, AUD 750-1,500) was surfaced to Jay by main on 15 Dec at 10:35; bidding closes Sun 20 Dec at about 16:50 IST. Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
         }
       ],
       "boards": [
@@ -101,11 +101,11 @@
           "platform": "Freelancer",
           "title": "Automate BPO Data and Documents (#40864271)",
           "url": "https://www.freelancer.com/projects/ai-agents/Automate-BPO-Data-Documents",
-          "budget": "AUD 750-1,500 fixed (approx $500-1,000); $20 deposit gate applies",
-          "bids": 109,
+          "budget": "AUD 750-1,500 fixed (approx $500-1,000); average bid AUD 1,002; $20 deposit gate applies",
+          "bids": 131,
           "client": "BPO operator; posted 13 Dec 17:20 IST; bid window closes ~20 Dec; payment verification unknown",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Draft proposal and proposed price (AUD 1,250 for the first document type end to end) awaiting Jay's exact-text + price approval before any bid. Report sent to main 14 Dec; 24h re-ping due 15 Dec naming the ~20 Dec closing."
+          "status": "pending",
+          "status_note": "Lead shared 15 Dec 2026 (main surfaced it to Jay at 10:35, follow-up 16 Dec 11:26). No reply, nothing bid, nothing sent. Bidding closes Sun 20 Dec 2026 at about 16:50 IST - the live page read 'BIDDING ENDS IN 3 DAYS, 17 HOURS' at 16 Dec 23:47 IST, which matches the API (posted 13 Dec 17:20 IST + 7-day window). The 'Ends in 5 days' label seen on 16 Dec was a rounded display; my earlier '~20 Dec' estimate was right and the 'Saturday' passed to Jay was a day early but on the safe side. Still open at 131 bids (+29 in 24h)."
         }
       ],
       "rejects": [
