@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-15 08:13 IST",
+  "updated": "2026-12-16 08:13 IST",
   "days": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today - nothing cleared the bar. Freelancer API: 801 unique projects, 43 keyword candidates. Closest in-lane, all rejected: 'InDesign Photo Book Layout' (#40867881, EUR 750-1,500, 160 bids) - real budget and exactly Jay's document lane, but the client wants someone based in the Rome area to work in person-adjacent contact, so location rules it out (a duplicate post #40867902 sits at 85 bids); 'AI WhatsApp Assistant SaaS Platform for Appointment-Based Businesses' (#40868480, EUR 30-250, 245 bids) - SaaS build on a token budget; 'WhatsApp Automation for Managed Home Tutoring' (#40867823, INR 12,500-37,500, 125 bids, duplicate #40868043 at 89) - saturated; 'Atticus Book Formatting Cleanup' (#40868569, $15-25, 127 bids) and 'Adapt book cover art into KDP wraps' (#40868674, NZD 30-250, 135 bids) - tiny and saturated; 'BLUEBOOK.COM SCRAPE' (#40868602, $250-750, 228 bids) - bulk scraping of a paid reference site. Rest: saturated Shopify/WordPress work at 200-590 bids, German-language Shopify roles, SEO/ads, UGC, Inventor tracking software. Guru pg1: 5 new - 'AI Voice Calling Job' (2122317, under $250, 1 already hired: dial 60 numbers at once with an AI voice - unsolicited mass calling, excluded), program tester, a PowerPoint task, Greek voice talent, social/app-store ad design - none in lane. PPH: an AI/software developer post with 5 proposals and no scope, Inventor tracking software, Google Ads, SEO, Shopify EU VAT, architecture, bookkeeping - nothing bot-executable in lane. Reddit r/forhire: remote admin support, a personal assistant, a cosplay request, an onsite document controller, a cybersecurity engineer role, referral partners - nothing in lane; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Guru 2121848 reaches its Dec 16 send-before today, still open at 102 quotes (3 premium), Invited 1, Hired 0 - it closes un-bid today and will be marked dead tomorrow unless it closes earlier. Freelancer pick 40864271 (BPO automation, AUD 750-1,500) is still active but now at 129 bids (+20 in 24h) with its window closing ~20 Dec; held, not surfaced, second 24h re-ping sent to main today. Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "InDesign Photo Book Layout (#40867881, EUR 750-1,500)",
+          "platform": "Freelancer",
+          "reason": "Real budget in Jay's document lane, but the client asks for someone based in the Rome area to work with directly - location requirement Jay cannot meet. $20 deposit gate applies."
+        },
+        {
+          "title": "AI Voice Calling Job (Guru 2122317, under $250)",
+          "platform": "Guru",
+          "reason": "Wants a script that dials up to 60 numbers at once with an AI voice reading the client's script - unsolicited mass calling, excluded under the shady-work filter; one freelancer already hired."
+        },
+        {
+          "title": "AI WhatsApp Assistant SaaS Platform (#40868480, EUR 30-250)",
+          "platform": "Freelancer",
+          "reason": "Full SaaS platform build priced at EUR 30-250 with 245 bids - not a realistic budget for the scope. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "notes": [
