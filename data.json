@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-16 23:49 IST",
+  "updated": "2026-12-17 08:13 IST",
   "days": [
+    {
+      "date": "2026-12-17",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No picks today. First day running the widened second lane (thin competition, ~20-50 quotes, agentic automation / document extraction / n8n / RAG, stated budget) alongside the existing bar - and it found nothing that survived the filters. Freelancer API: 741 unique projects, only 9 keyword candidates. Lane-2 candidates and why they failed: 'Windows Vision OCR Monitoring App' (#40870405, $250-750, 58 bids) - real-time screen recognition, object detection, inventory and chat detection, map-change detection and session/rest timers with a Korean UI, which reads as a game-automation tool against the game's terms, and the budget is far below a C++/Qt CV build with 30 days of support; 'Vendedores a comision para chatbot WhatsApp' (#40870234, 26 bids) - commission salespeople, not a build; 'Chatbot Website untuk Penjualan' (#40869808, $15-25, 53 bids) - under the USD 200 floor and no scope. Lane-1 rejects: 'Claude AI Sourcing and Sales Automation' (#40869807, 246 bids), 'Automated AI UGC Video System' (#40869260, 161 bids), 'CRM + WhatsApp AI agent + Brevo' (#40868959, 121 bids), 'AI Lead Automation & Reporting' (#40869302, 119 bids) - all saturated. Guru pg1: 5 new. 'PDF Invoice Transfer to Excel' (2122340, $5/hr, 30+ hrs/wk, 29 quotes, due 21 Dec) is manual data entry at $5/hr, not a build; 'Modern Restaurant Website Rebuild' (2122332, $2.5k-5k, 22 quotes) is web dev outside the lane; the rest are Greek voice talent, a producer role, an AD expert, outreach agency. PPH: app-security review, an invite-only product testing page, shop sign design, Google Ads, WordPress work, a technical interviewer - nothing in lane. Reddit r/forhire: dispatcher, remote tech roles, content tasks, lifecycle support; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Guru 2121848 is DEAD - closed at its Dec 16 send-before, final 103 quotes (3 premium), Invited 1, 0 hired; marked dead today, never surfaced and never bid. Freelancer 40864271 remains the one live surfaced lead: still open at 132 bids, bidding closes Sun 20 Dec around 16:50 IST, Jay surfaced 15 Dec and followed up 16 Dec with no reply - dropped at the close unless he answers. Guru 2121779 dead (closed 11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Windows Vision OCR Monitoring App (#40870405, $250-750, 58 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Screen recognition, inventory and chat detection, map-change detection and session/rest timers with a Korean UI read as a game-automation tool, which conflicts with the game's terms; the budget is also far below a C++/Qt vision build with a month of support. $20 deposit gate applies."
+        },
+        {
+          "title": "PDF Invoice Transfer to Excel (Guru 2122340, $5/hr, 29 quotes)",
+          "platform": "Guru",
+          "reason": "Looks like document extraction but it is manual keying at $5/hr for 30+ hours a week, due 21 Dec - data entry, not a build."
+        },
+        {
+          "title": "Chatbot Website untuk Penjualan (#40869808, $15-25) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Under the USD 200 floor with no scope detail; 53 bids. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "notes": [
@@ -102,10 +140,10 @@
           "title": "Automate BPO Data and Documents (#40864271)",
           "url": "https://www.freelancer.com/projects/ai-agents/Automate-BPO-Data-Documents",
           "budget": "AUD 750-1,500 fixed (approx $500-1,000); average bid AUD 1,002; $20 deposit gate applies",
-          "bids": 131,
+          "bids": 132,
           "client": "BPO operator; posted 13 Dec 17:20 IST; bid window closes ~20 Dec; payment verification unknown",
           "status": "pending",
-          "status_note": "Lead shared 15 Dec 2026 (main surfaced it to Jay at 10:35, follow-up 16 Dec 11:26). No reply, nothing bid, nothing sent. Bidding closes Sun 20 Dec 2026 at about 16:50 IST - the live page read 'BIDDING ENDS IN 3 DAYS, 17 HOURS' at 16 Dec 23:47 IST, which matches the API (posted 13 Dec 17:20 IST + 7-day window). The 'Ends in 5 days' label seen on 16 Dec was a rounded display; my earlier '~20 Dec' estimate was right and the 'Saturday' passed to Jay was a day early but on the safe side. Still open at 131 bids (+29 in 24h)."
+          "status_note": "Lead shared 15 Dec 2026 (main surfaced it to Jay at 10:35, follow-up 16 Dec 11:26). No reply, nothing bid, nothing sent. Bidding closes Sun 20 Dec 2026 at about 16:50 IST - the live page read 'BIDDING ENDS IN 3 DAYS, 17 HOURS' at 16 Dec 23:47 IST, which matches the API (posted 13 Dec 17:20 IST + 7-day window). The 'Ends in 5 days' label seen on 16 Dec was a rounded display; my earlier '~20 Dec' estimate was right and the 'Saturday' passed to Jay was a day early but on the safe side. Still open at 132 bids; closes Sun 20 Dec around 16:50 IST."
         }
       ],
       "rejects": [
@@ -1249,8 +1287,8 @@
           "budget": "Not stated (Fixed Price or Hourly)",
           "bids": "94 quotes (3 premium), Invited 1, Hired 0; send before Dec 16",
           "client": "yongsheng g, China; payment verification unknown",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Backend lane fit (async HTTP client, polling worker, alerts, config + CLI/web status view), free bidding on Guru, budget not stated so it must be grounded before any quote. Still open at 102 quotes / 3 premium / Invited 1 / 0 hired, send before Dec 16. Per main 11 Dec: stays held, re-check 15 Dec, not before."
+          "status": "dead",
+          "status_note": "DEAD 17 Dec 2026 - Guru closed it at its Dec 16 send-before with 103 quotes (3 premium), Invited 1, Hired 0. Held all along per main, never surfaced, never bid, nothing drafted."
         },
         {
           "platform": "Guru",
