@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-17 08:13 IST",
+  "updated": "2026-12-18 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-18",
+      "notes": [
+        {
+          "type": "info",
+          "text": "1 pick, and it is the first from the widened second lane (thin competition, stated budget, narrow scope). Freelancer API: 705 unique projects, only 8 keyword candidates in the AI/automation set, so I widened the lane-2 keyword pass to plain automation terms (automate, Excel, PDF, spreadsheet, API, integration, bot, Python) and hand-reviewed the 24 jobs sitting at 15-60 bids. That is where this pick came from: 'UiPath Desktop Form Automation' (#40872016, INR 12,500-37,500, 42 bids, average bid INR 20,036) - read a CSV/Excel sheet, fill a desktop app form, submit valid rows, park invalid rows for review instead of halting, with logging. Clear narrow scope, stated budget, no retainer, no demo gate. Lane-2 rejects: 'Build Social Media Auto-Posting System' (#40872347, INR 600-1,500, 26 bids) - under the USD 200 floor; 'Evaluate and Rank LLM Responses' (#40872724, $8-15/hr, 51 bids) - annotation work, not a build; 'Excel-Driven Form Automation' (#40871091 and #40871215, 41 and 54 bids) - a cookie-driven web form submitter, which is spam automation, excluded; 'Video watching ad service' (#40871841) - ad-view fraud, excluded; 'Automate Excel Report Updates' (#40871226, INR 600-1,500) - under the floor; the rest were manual typing/transcription jobs. Lane-1 rejects, saturated: 90-agent AI team build (232 bids), WordPress + Claude Code (179), n8n Cloud automation setup (146). Guru pg1: 6 new - 'Administration, Business Support & AI' (2122353, $15-25/hr, 3-6 months, 0 quotes) is a part-time VA role not a build; email notifications in WordPress, sales manager, journalist researcher, playing-card designer, a demand letter - nothing in lane. PPH: a Windows app field trial, Drupal work, portfolio theme fix, a $10 English-to-Arabic speech translation job, an on-camera coding tutorial (needs the freelancer on camera), YouTube comment posting (excluded) - nothing in lane. Reddit r/forhire: YouTube host, content tasks, documentary researcher, multilingual voice recording; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Freelancer 40864271 (BPO automation) is still the one live surfaced lead: open at 131 bids, bidding closes Sun 20 Dec around 16:50 IST - two days left, Jay surfaced 15 Dec and followed up 16 Dec with no reply, so it drops at the close unless he answers. New lane-2 pick 40872016 closes Thu 24 Dec at about 22:13 IST (live page read 'BIDDING ENDS IN 6 DAYS, 14 HOURS' at 18 Dec 08:13). Guru 2121848 dead (closed 16 Dec, 103 quotes, 0 hired); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [
+        {
+          "platform": "Freelancer",
+          "title": "UiPath Desktop Form Automation (#40872016)",
+          "url": "https://www.freelancer.com/projects/automation/UiPath-Desktop-Form-Automation",
+          "budget": "INR 12,500-37,500 fixed (average bid INR 20,036); $20 deposit gate applies",
+          "bids": 42,
+          "client": "posted 17 Dec 22:42 IST; bidding closes Thu 24 Dec ~22:13 IST; payment verification unknown",
+          "status": "spotted",
+          "status_note": "HELD in review - not surfaced. Lane 2 (thin competition, narrow scope). Draft proposal and proposed price (INR 24,000 fixed) awaiting Jay's exact-text + price approval before any bid. Deadline Thu 24 Dec ~22:13 IST; 24h re-ping to main if no answer by 19 Dec."
+        }
+      ],
+      "rejects": [
+        {
+          "title": "Excel-Driven Form Automation (#40871091 / #40871215, INR 600-1,500, 41 and 54 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Wants a cookie-driven web automation that submits online forms from Excel data - spam/abuse shape, excluded regardless of bid count."
+        },
+        {
+          "title": "Evaluate and Rank LLM Responses (#40872724, $8-15/hr, 51 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Human ranking and annotation of LLM output, not a build; hourly rate is far below the floor."
+        },
+        {
+          "title": "Build Social Media Auto-Posting System (#40872347, INR 600-1,500, 26 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Thin competition but the stated budget is roughly $7-18, well under the USD 200 floor, and the scope is a multi-platform posting pipeline. $20 deposit gate applies."
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "notes": [
@@ -140,7 +189,7 @@
           "title": "Automate BPO Data and Documents (#40864271)",
           "url": "https://www.freelancer.com/projects/ai-agents/Automate-BPO-Data-Documents",
           "budget": "AUD 750-1,500 fixed (approx $500-1,000); average bid AUD 1,002; $20 deposit gate applies",
-          "bids": 132,
+          "bids": 131,
           "client": "BPO operator; posted 13 Dec 17:20 IST; bid window closes ~20 Dec; payment verification unknown",
           "status": "pending",
           "status_note": "Lead shared 15 Dec 2026 (main surfaced it to Jay at 10:35, follow-up 16 Dec 11:26). No reply, nothing bid, nothing sent. Bidding closes Sun 20 Dec 2026 at about 16:50 IST - the live page read 'BIDDING ENDS IN 3 DAYS, 17 HOURS' at 16 Dec 23:47 IST, which matches the API (posted 13 Dec 17:20 IST + 7-day window). The 'Ends in 5 days' label seen on 16 Dec was a rounded display; my earlier '~20 Dec' estimate was right and the 'Saturday' passed to Jay was a day early but on the safe side. Still open at 132 bids; closes Sun 20 Dec around 16:50 IST."
