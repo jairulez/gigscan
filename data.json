@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-18 08:14 IST",
+  "updated": "2026-12-19 08:14 IST",
   "days": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today. Freelancer API: 658 unique projects (swept to exhaustion), and the widened lane-2 pass (plain automation terms plus AI keywords) surfaced 31 jobs at 0-60 bids - none survived the filters. Lane-2 rejects worth naming: 'AI PDF Data Extraction Tool' (#40873880, INR 1,500-12,500, 44 bids) and 'WhatsApp Scrap Order Automation' (#40874035, INR 1,500-12,500, 42 bids) are real in-lane briefs but their stated ceilings are around USD 150, under the floor; 'Claude AI Marketing Automation Agent' (#40873453, INR 600-1,500) and 'Meta Verification & WhatsApp API Setup' (#40873960, INR 600-1,500) are token budgets; 'Modify Crestron Lighting Automation' (#40873584, $750-1,500, 49 bids) is hardware-specific Crestron Toolbox work, not Jay's lane; two 'Stworzenie Bota do Gry Przeglądarkowej' posts (#40874159/#40874160) and an 'FPS Aim Assist' (#40874044) are game bots and cheat tools, excluded; the rest were manual typing, PDF-to-Word conversions, contact entry and Excel dashboard jobs. Guru pg1: 6 new - 'Install Playtube - video sharing' (2122355, under $250, 60 quotes) is a script install under the floor and saturated; 'pdf for a book cover' (2122365, 21 quotes) is cover layout with no stated budget, so it fails the lane-2 stated-budget rule; the rest are translation, RV damage inspection, legal representation, invitations, exec job-search assistant, lead delivery, payroll testing, AutoCAD - nothing in lane. PPH: a Nigerian music platform role, a dental practice request, construction estimating, GEO/SEO, a systems engineer role, book reviewers, WordPress homepage design, a Substack growth ask, and 'integrate terminal using Open AI' with 33 proposals and no scope - nothing in lane. Reddit r/forhire: marketplace growth lead, Meta ads on rev share, thumbnail artist, US market research assistant; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Freelancer 40864271 (BPO automation, surfaced to Jay 15 Dec) closes TOMORROW, Sun 20 Dec around 16:50 IST, and is now at 134 bids with no reply - it drops at the close unless Jay answers. Freelancer 40872016 (UiPath form automation, held, never surfaced) is at 46 bids, closes Thu 24 Dec ~22:13 IST; 24h re-ping sent to main today. Guru 2121848 dead (closed 16 Dec); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "AI PDF Data Extraction Tool (#40873880, INR 1,500-12,500, 44 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Genuine in-lane brief (bulk PDF upload with extraction) but the stated ceiling is about USD 150, under the floor; 44 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "WhatsApp Scrap Order Automation (#40874035, INR 1,500-12,500, 42 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "WhatsApp order and dispatch automation for a scrap trader, thin competition, but the stated ceiling is about USD 150 and the brief leaves the dispatch side open. Under the floor. $20 deposit gate applies."
+        },
+        {
+          "title": "Install Playtube - video sharing (Guru 2122355, under $250, 60 quotes)",
+          "platform": "Guru",
+          "reason": "Envato script installation on the client's server; under the floor and already at 60 quotes."
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "notes": [
@@ -26,10 +64,10 @@
           "title": "UiPath Desktop Form Automation (#40872016)",
           "url": "https://www.freelancer.com/projects/automation/UiPath-Desktop-Form-Automation",
           "budget": "INR 12,500-37,500 fixed (average bid INR 20,036); $20 deposit gate applies",
-          "bids": 42,
+          "bids": 46,
           "client": "posted 17 Dec 22:42 IST; bidding closes Thu 24 Dec ~22:13 IST; payment verification unknown",
           "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Lane 2 (thin competition, narrow scope). Draft proposal and proposed price (INR 24,000 fixed) awaiting Jay's exact-text + price approval before any bid. Deadline Thu 24 Dec ~22:13 IST; 24h re-ping to main if no answer by 19 Dec."
+          "status_note": "HELD in review - not surfaced. Lane 2 (thin competition, narrow scope). Draft proposal and proposed price (INR 24,000 fixed) awaiting Jay's exact-text + price approval before any bid. Deadline Thu 24 Dec ~22:13 IST. Reported to main 18 Dec 08:16; 24h re-ping sent 19 Dec. Still open at 46 bids (+4)."
         }
       ],
       "rejects": [
@@ -189,7 +227,7 @@
           "title": "Automate BPO Data and Documents (#40864271)",
           "url": "https://www.freelancer.com/projects/ai-agents/Automate-BPO-Data-Documents",
           "budget": "AUD 750-1,500 fixed (approx $500-1,000); average bid AUD 1,002; $20 deposit gate applies",
-          "bids": 131,
+          "bids": 134,
           "client": "BPO operator; posted 13 Dec 17:20 IST; bid window closes ~20 Dec; payment verification unknown",
           "status": "pending",
           "status_note": "Lead shared 15 Dec 2026 (main surfaced it to Jay at 10:35, follow-up 16 Dec 11:26). No reply, nothing bid, nothing sent. Bidding closes Sun 20 Dec 2026 at about 16:50 IST - the live page read 'BIDDING ENDS IN 3 DAYS, 17 HOURS' at 16 Dec 23:47 IST, which matches the API (posted 13 Dec 17:20 IST + 7-day window). The 'Ends in 5 days' label seen on 16 Dec was a rounded display; my earlier '~20 Dec' estimate was right and the 'Saturday' passed to Jay was a day early but on the safe side. Still open at 132 bids; closes Sun 20 Dec around 16:50 IST."
