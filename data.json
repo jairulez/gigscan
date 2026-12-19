@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 08:14 IST",
+  "updated": "2026-12-19 11:52 IST",
   "days": [
     {
       "date": "2026-12-19",
@@ -10,7 +10,7 @@
         },
         {
           "type": "warn",
-          "text": "Freelancer 40864271 (BPO automation, surfaced to Jay 15 Dec) closes TOMORROW, Sun 20 Dec around 16:50 IST, and is now at 134 bids with no reply - it drops at the close unless Jay answers. Freelancer 40872016 (UiPath form automation, held, never surfaced) is at 46 bids, closes Thu 24 Dec ~22:13 IST; 24h re-ping sent to main today. Guru 2121848 dead (closed 16 Dec); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+          "text": "Freelancer 40864271 (BPO automation, surfaced to Jay 15 Dec) closes TOMORROW, Sun 20 Dec around 16:50 IST, and is now at 134 bids with no reply - it drops at the close unless Jay answers. Freelancer 40872016 (UiPath form automation, surfaced to Jay 18 Dec 08:16) is at 46 bids, closes Thu 24 Dec ~22:13 IST; 24h re-ping sent to main today. Guru 2121848 dead (closed 16 Dec); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
         }
       ],
       "boards": [
@@ -48,7 +48,7 @@
         },
         {
           "type": "warn",
-          "text": "Freelancer 40864271 (BPO automation) is still the one live surfaced lead: open at 131 bids, bidding closes Sun 20 Dec around 16:50 IST - two days left, Jay surfaced 15 Dec and followed up 16 Dec with no reply, so it drops at the close unless he answers. New lane-2 pick 40872016 closes Thu 24 Dec at about 22:13 IST (live page read 'BIDDING ENDS IN 6 DAYS, 14 HOURS' at 18 Dec 08:13). Guru 2121848 dead (closed 16 Dec, 103 quotes, 0 hired); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+          "text": "Freelancer 40864271 (BPO automation) is still the one live surfaced lead: open at 131 bids, bidding closes Sun 20 Dec around 16:50 IST - two days left, Jay surfaced 15 Dec and followed up 16 Dec with no reply, so it drops at the close unless he answers. Lane-2 pick 40872016 was surfaced to Jay by main on 18 Dec at 08:16 and closes Thu 24 Dec at about 22:13 IST (live page read 'BIDDING ENDS IN 6 DAYS, 14 HOURS' at 18 Dec 08:13). Guru 2121848 dead (closed 16 Dec, 103 quotes, 0 hired); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
         }
       ],
       "boards": [
@@ -66,8 +66,8 @@
           "budget": "INR 12,500-37,500 fixed (average bid INR 20,036); $20 deposit gate applies",
           "bids": 46,
           "client": "posted 17 Dec 22:42 IST; bidding closes Thu 24 Dec ~22:13 IST; payment verification unknown",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Lane 2 (thin competition, narrow scope). Draft proposal and proposed price (INR 24,000 fixed) awaiting Jay's exact-text + price approval before any bid. Deadline Thu 24 Dec ~22:13 IST. Reported to main 18 Dec 08:16; 24h re-ping sent 19 Dec. Still open at 46 bids (+4)."
+          "status": "pending",
+          "status_note": "Lead shared 18 Dec 2026 at 08:16 - main put it in front of Jay in the app chat with the INR 24,000 draft as an editable field. No reply yet; nothing bid, nothing sent. Bidding closes Thu 24 Dec at about 22:13 IST (live page read 'BIDDING ENDS IN 6 DAYS, 14 HOURS' at 18 Dec 08:13). Surfaced-unanswered rule applies: if Jay has not replied by 20 Dec 08:16 this reads dropped in the closeout. Main's follow-up on Mon 21 Dec is the only re-ask. The $20 deposit gate is separate from Jay's go on the text and the price. Now at 46 bids."
         }
       ],
       "rejects": [
