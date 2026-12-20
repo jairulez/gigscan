@@ -1,6 +1,65 @@
 {
-  "updated": "2026-12-19 11:52 IST",
+  "updated": "2026-12-20 08:27 IST",
   "days": [
+    {
+      "date": "2026-12-20",
+      "notes": [
+        {
+          "type": "info",
+          "text": "2 picks today, both held and unsurfaced. (1) Freelancer 'AI WhatsApp Matchmaking Bot' (#40875026, INR 150,000-250,000, 52 bids, posted 19 Dec 20:00 IST) - an MVP built on the official Meta WhatsApp Cloud API: WhatsApp onboarding with 40-50 profile data points, two-way mutual matching, an explanation for every recommendation, accept/reject feedback that visibly changes future matches, and identities hidden until both sides accept. Detailed spec, real budget, squarely in the WhatsApp-bot/AI lane; competition is 52 bids rather than the usual 150-300. (2) PeoplePerHour 'Professional Preprint for Children's Book' ($384, 23 proposals) - prepress only: take finished artwork and layouts and make a production-ready PDF to the printer's spec sheet (trim, bleed, colour profile, PDF settings), no creative work. Narrow, stated budget, thin competition, and exactly Jay's book-production lane. Freelancer API: 628 unique projects, 49 jobs at 0-60 bids reviewed; the rest were typing/Excel entry, PDF-to-Word conversions, financial-guidance expert reviews at $30-50, an option-chain Excel sheet, an AWS data pipeline repost at INR 750-1,250, a Jenkins/Docker CI-CD build, a Naver Shopping scraper, a Chicken Road cash-out prediction bot and an 'SEO bot' (excluded as gambling/automation-for-hire shapes), and an 'Excel-to-Website Form Automation' repost that is a form-spam tool. Guru pg1: 4 new - GoHighLevel website developer, translators, CAD bracket, social media manager - nothing in lane. PPH also had a WhatsApp message download task and an 'upload my 8 ChatGPT websites' request - nothing else in lane. Reddit r/forhire: a template post and paid beta testers for an event app; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Two surfaced leads close out today. 40864271 (BPO automation) expires un-bid at its Sunday ~16:50 IST deadline - surfaced 15 Dec, two follow-ups, no reply, 134 bids. 40872016 (UiPath form automation) hits the 48h surfaced-unanswered mark at 08:16 today, so it reads dropped; the job itself stays open until Thu 24 Dec and main's Mon 21 Dec follow-up is the only re-ask. Guru 2121848 dead (closed 16 Dec); 2121779 dead (11 Dec); 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [
+        {
+          "platform": "Freelancer",
+          "title": "AI WhatsApp Matchmaking Bot (#40875026)",
+          "url": "https://www.freelancer.com/projects/ai-chatbot-development/WhatsApp-Matchmaking-Bot",
+          "budget": "INR 150,000-250,000 fixed (approx $1,800-3,000); $20 deposit gate applies",
+          "bids": 52,
+          "client": "posted 19 Dec 20:00 IST; 1,000+ user MVP for India; official Meta WhatsApp Cloud API required; payment verification unknown",
+          "status": "spotted",
+          "status_note": "HELD in review - not surfaced. Draft proposal with a phased price (INR 150,000 phase 1, INR 70,000 phase 2) awaiting Jay's exact-text + price approval. Bidding closes ~26 Dec."
+        },
+        {
+          "platform": "PeoplePerHour",
+          "title": "Professional Preprint for Children's Book (prepress only)",
+          "url": "https://www.peopleperhour.com/freelance-jobs/design/books-magazines/professional-preprint-for-children-s-book-4535370",
+          "budget": "$384 fixed (client's stated budget)",
+          "bids": 23,
+          "client": "posted ~19 Dec; illustrated children's book interior for offset printing; printer spec sheet supplied; payment verification unknown",
+          "status": "spotted",
+          "status_note": "HELD in review - not surfaced. Draft proposal at the client's $384. Job 4535370 on PeoplePerHour; 23 proposals when scanned."
+        }
+      ],
+      "rejects": [
+        {
+          "title": "Chicken Road Cash-Out Prediction Bot (#40875509, INR 750-1,250) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Prediction tool for a gambling game - excluded."
+        },
+        {
+          "title": "Excel-to-Website Form Automation (#40875207, INR 600-1,500) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Reads Excel rows and submits them into a website form - form-spam shape, excluded; same repost pattern seen on 18 Dec."
+        },
+        {
+          "title": "Naver Shopping Research Automation (#40874495, INR 750-1,250) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Product data collection from Naver Shopping; under the budget floor and a marketplace-scraping shape."
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "notes": [
@@ -64,10 +123,10 @@
           "title": "UiPath Desktop Form Automation (#40872016)",
           "url": "https://www.freelancer.com/projects/automation/UiPath-Desktop-Form-Automation",
           "budget": "INR 12,500-37,500 fixed (average bid INR 20,036); $20 deposit gate applies",
-          "bids": 46,
+          "bids": 49,
           "client": "posted 17 Dec 22:42 IST; bidding closes Thu 24 Dec ~22:13 IST; payment verification unknown",
-          "status": "pending",
-          "status_note": "Lead shared 18 Dec 2026 at 08:16 - main put it in front of Jay in the app chat with the INR 24,000 draft as an editable field. No reply yet; nothing bid, nothing sent. Bidding closes Thu 24 Dec at about 22:13 IST (live page read 'BIDDING ENDS IN 6 DAYS, 14 HOURS' at 18 Dec 08:13). Surfaced-unanswered rule applies: if Jay has not replied by 20 Dec 08:16 this reads dropped in the closeout. Main's follow-up on Mon 21 Dec is the only re-ask. The $20 deposit gate is separate from Jay's go on the text and the price. Now at 46 bids."
+          "status": "dead",
+          "status_note": "DROPPED 20 Dec 2026 - surfaced to Jay 18 Dec 08:16 with the INR 24,000 draft as an editable field; no reply by the 48h mark (20 Dec 08:16), so the surfaced-unanswered rule applies. Nothing bid, nothing sent. Main's follow-up on Mon 21 Dec is the only re-ask; the job itself stays open until Thu 24 Dec ~22:13 IST and is at 49 bids, so a yes before then would revive it."
         }
       ],
       "rejects": [
@@ -229,8 +288,8 @@
           "budget": "AUD 750-1,500 fixed (approx $500-1,000); average bid AUD 1,002; $20 deposit gate applies",
           "bids": 134,
           "client": "BPO operator; posted 13 Dec 17:20 IST; bid window closes ~20 Dec; payment verification unknown",
-          "status": "pending",
-          "status_note": "Lead shared 15 Dec 2026 (main surfaced it to Jay at 10:35, follow-up 16 Dec 11:26). No reply, nothing bid, nothing sent. Bidding closes Sun 20 Dec 2026 at about 16:50 IST - the live page read 'BIDDING ENDS IN 3 DAYS, 17 HOURS' at 16 Dec 23:47 IST, which matches the API (posted 13 Dec 17:20 IST + 7-day window). The 'Ends in 5 days' label seen on 16 Dec was a rounded display; my earlier '~20 Dec' estimate was right and the 'Saturday' passed to Jay was a day early but on the safe side. Still open at 132 bids; closes Sun 20 Dec around 16:50 IST."
+          "status": "dead",
+          "status_note": "DROPPED 20 Dec 2026 - surfaced to Jay 15 Dec 10:35 with a follow-up 16 Dec 11:26, no reply in five days; bidding closes today (Sun 20 Dec ~16:50 IST) with 134 bids. Nothing bid, nothing sent. Main's decision was to hold the Oct 29 bar, so it expires un-bid."
         }
       ],
       "rejects": [
