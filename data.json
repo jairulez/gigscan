@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-20 08:27 IST",
+  "updated": "2026-12-21 08:17 IST",
   "days": [
+    {
+      "date": "2026-12-21",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today. Freelancer API: 556 unique projects (swept to exhaustion), 39 jobs reviewed at 0-60 bids - all typing/Excel entry, PDF-to-Word conversions, spreadsheet fixes, or excluded shapes (two betting-bot requests, Russian TikTok creator outreach, a Turnitin API reselling partnership). Closest to lane and still rejected: 'Senior AI Playwright Automation Engineer' (#40876197, INR 37,500-75,000, 34 bids) is an ongoing hire with shift hours and a 6+ years requirement, not a fixed build; 'Validate CME MBOFD API Data' (#40875742, INR 12,500-37,500, 28 bids) is futures-market data QA needing domain knowledge outside the lane; 'Excel Retail Sales Dashboard' (#40875882, INR 12,500-37,500, 29 bids) is spreadsheet work rather than automation. Guru pg1: 1 new - social media content creator; nothing in lane. PPH latest: an Oromo voice recording, an iOS build, a 60-day lifestyle/budget assistant, retail design, UK company formation, wall mural illustration, a PHP contact-form fix at 40 proposals, a Saudi training provider, and the children's book prepress job we already hold - nothing new in lane. Reddit r/forhire: a cashier, a remote admin assistant, a 4G sleeper-phone modder, a personal assistant; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Tracked: Freelancer 40875026 (WhatsApp matchmaking MVP, held, unsurfaced) is at 74 bids (+22 in 24h) and closes ~26 Dec. PeoplePerHour 4535370 (children's book prepress, held, unsurfaced) is at 27 proposals and still open. Freelancer 40864271 is now confirmed frozen/closed by the platform at its Sunday deadline - dead, never bid. 40872016 stays dead under the 48h surfaced-unanswered rule; its job is open until 24 Dec and main's Mon 21 Dec follow-up is the only re-ask. Guru 2121848 dead (16 Dec), 2121779 dead (11 Dec), 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Senior AI Playwright Automation Engineer (#40876197, INR 37,500-75,000, 34 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Ongoing hire with fixed shift hours and a 6+ years requirement rather than a fixed-scope build; not bot-executable delivery. $20 deposit gate applies."
+        },
+        {
+          "title": "Validate CME MBOFD API Data (#40875742, INR 12,500-37,500, 28 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Futures-market data validation needing CME domain knowledge outside the lane; thin budget for the scope. $20 deposit gate applies."
+        },
+        {
+          "title": "Android Chicken Road Betting Bot / Automated X Betting Bot (#40875961, #40876581) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Betting automation on a gambling platform - excluded."
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "notes": [
@@ -26,20 +64,20 @@
           "title": "AI WhatsApp Matchmaking Bot (#40875026)",
           "url": "https://www.freelancer.com/projects/ai-chatbot-development/WhatsApp-Matchmaking-Bot",
           "budget": "INR 150,000-250,000 fixed (approx $1,800-3,000); $20 deposit gate applies",
-          "bids": 52,
+          "bids": 74,
           "client": "posted 19 Dec 20:00 IST; 1,000+ user MVP for India; official Meta WhatsApp Cloud API required; payment verification unknown",
           "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Draft proposal with a phased price (INR 150,000 phase 1, INR 70,000 phase 2) awaiting Jay's exact-text + price approval. Bidding closes ~26 Dec."
+          "status_note": "HELD in review - not surfaced. Draft proposal with a phased price (INR 150,000 phase 1, INR 70,000 phase 2) awaiting Jay's exact-text + price approval. Bidding closes ~26 Dec; now at 74 bids (+22 in 24h)."
         },
         {
           "platform": "PeoplePerHour",
           "title": "Professional Preprint for Children's Book (prepress only)",
           "url": "https://www.peopleperhour.com/freelance-jobs/design/books-magazines/professional-preprint-for-children-s-book-4535370",
           "budget": "$384 fixed (client's stated budget)",
-          "bids": 23,
+          "bids": 27,
           "client": "posted ~19 Dec; illustrated children's book interior for offset printing; printer spec sheet supplied; payment verification unknown",
           "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Draft proposal at the client's $384. Job 4535370 on PeoplePerHour; 23 proposals when scanned."
+          "status_note": "HELD in review - not surfaced. Draft proposal at the client's $384. Job 4535370 on PeoplePerHour; now 27 proposals, still OPEN FOR PROPOSALS."
         }
       ],
       "rejects": [
