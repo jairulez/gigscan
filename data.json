@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 08:17 IST",
+  "updated": "2026-12-21 08:21 IST",
   "days": [
     {
       "date": "2026-12-21",
@@ -10,7 +10,7 @@
         },
         {
           "type": "warn",
-          "text": "Tracked: Freelancer 40875026 (WhatsApp matchmaking MVP, held, unsurfaced) is at 74 bids (+22 in 24h) and closes ~26 Dec. PeoplePerHour 4535370 (children's book prepress, held, unsurfaced) is at 27 proposals and still open. Freelancer 40864271 is now confirmed frozen/closed by the platform at its Sunday deadline - dead, never bid. 40872016 stays dead under the 48h surfaced-unanswered rule; its job is open until 24 Dec and main's Mon 21 Dec follow-up is the only re-ask. Guru 2121848 dead (16 Dec), 2121779 dead (11 Dec), 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
+          "text": "Tracked: Freelancer 40875026 (WhatsApp matchmaking MVP) is DEAD - withdrawn 20 Dec 11:48 because WhatsApp prohibits dating services on the Cloud API; it was at 74 bids when killed. PeoplePerHour 4535370 (children's book prepress) is tracked only - PPH is the account Jay dropped over the annual fee, so it stays off his desk. Freelancer 40864271 is now confirmed frozen/closed by the platform at its Sunday deadline - dead, never bid. 40872016 stays dead under the 48h surfaced-unanswered rule; its job is open until 24 Dec and main's Mon 21 Dec follow-up is the only re-ask. Guru 2121848 dead (16 Dec), 2121779 dead (11 Dec), 40859084 and 40850823 dead/dropped. Shopify 2121234 response watch: no email yet."
         }
       ],
       "boards": [
@@ -44,7 +44,7 @@
       "notes": [
         {
           "type": "info",
-          "text": "2 picks today, both held and unsurfaced. (1) Freelancer 'AI WhatsApp Matchmaking Bot' (#40875026, INR 150,000-250,000, 52 bids, posted 19 Dec 20:00 IST) - an MVP built on the official Meta WhatsApp Cloud API: WhatsApp onboarding with 40-50 profile data points, two-way mutual matching, an explanation for every recommendation, accept/reject feedback that visibly changes future matches, and identities hidden until both sides accept. Detailed spec, real budget, squarely in the WhatsApp-bot/AI lane; competition is 52 bids rather than the usual 150-300. (2) PeoplePerHour 'Professional Preprint for Children's Book' ($384, 23 proposals) - prepress only: take finished artwork and layouts and make a production-ready PDF to the printer's spec sheet (trim, bleed, colour profile, PDF settings), no creative work. Narrow, stated budget, thin competition, and exactly Jay's book-production lane. Freelancer API: 628 unique projects, 49 jobs at 0-60 bids reviewed; the rest were typing/Excel entry, PDF-to-Word conversions, financial-guidance expert reviews at $30-50, an option-chain Excel sheet, an AWS data pipeline repost at INR 750-1,250, a Jenkins/Docker CI-CD build, a Naver Shopping scraper, a Chicken Road cash-out prediction bot and an 'SEO bot' (excluded as gambling/automation-for-hire shapes), and an 'Excel-to-Website Form Automation' repost that is a form-spam tool. Guru pg1: 4 new - GoHighLevel website developer, translators, CAD bracket, social media manager - nothing in lane. PPH also had a WhatsApp message download task and an 'upload my 8 ChatGPT websites' request - nothing else in lane. Reddit r/forhire: a template post and paid beta testers for an event app; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+          "text": "1 live pick today plus 1 withdrawn the same day. (1) Freelancer 'AI WhatsApp Matchmaking Bot' (#40875026, INR 150,000-250,000, 52 bids, posted 19 Dec 20:00 IST) - an MVP built on the official Meta WhatsApp Cloud API: WhatsApp onboarding with 40-50 profile data points, two-way mutual matching, an explanation for every recommendation, accept/reject feedback that visibly changes future matches, and identities hidden until both sides accept. Detailed spec, real budget, squarely in the WhatsApp-bot/AI lane; competition is 52 bids rather than the usual 150-300. (2) PeoplePerHour 'Professional Preprint for Children's Book' ($384, 23 proposals) - prepress only: take finished artwork and layouts and make a production-ready PDF to the printer's spec sheet (trim, bleed, colour profile, PDF settings), no creative work. Narrow, stated budget, thin competition, and exactly Jay's book-production lane. Freelancer API: 628 unique projects, 49 jobs at 0-60 bids reviewed; the rest were typing/Excel entry, PDF-to-Word conversions, financial-guidance expert reviews at $30-50, an option-chain Excel sheet, an AWS data pipeline repost at INR 750-1,250, a Jenkins/Docker CI-CD build, a Naver Shopping scraper, a Chicken Road cash-out prediction bot and an 'SEO bot' (excluded as gambling/automation-for-hire shapes), and an 'Excel-to-Website Form Automation' repost that is a form-spam tool. Guru pg1: 4 new - GoHighLevel website developer, translators, CAD bracket, social media manager - nothing in lane. PPH also had a WhatsApp message download task and an 'upload my 8 ChatGPT websites' request - nothing else in lane. Reddit r/forhire: a template post and paid beta testers for an event app; r/slavelabour offers only. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
         },
         {
           "type": "warn",
@@ -66,8 +66,8 @@
           "budget": "INR 150,000-250,000 fixed (approx $1,800-3,000); $20 deposit gate applies",
           "bids": 74,
           "client": "posted 19 Dec 20:00 IST; 1,000+ user MVP for India; official Meta WhatsApp Cloud API required; payment verification unknown",
-          "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Draft proposal with a phased price (INR 150,000 phase 1, INR 70,000 phase 2) awaiting Jay's exact-text + price approval. Bidding closes ~26 Dec; now at 74 bids (+22 in 24h)."
+          "status": "dead",
+          "status_note": "DEAD 21 Dec 2026 - pulled before any bid. WhatsApp's Business Messaging Policy lists Dating services among its prohibited business categories, so a matchmaking bot on the official Cloud API is a platform-eligibility risk: the client could lose the number or the app at any point. Main withdrew the draft with Jay on 20 Dec at 11:48. Do not re-ping, do not revive. Bidding would have closed ~26 Dec."
         },
         {
           "platform": "PeoplePerHour",
@@ -77,7 +77,7 @@
           "bids": 27,
           "client": "posted ~19 Dec; illustrated children's book interior for offset printing; printer spec sheet supplied; payment verification unknown",
           "status": "spotted",
-          "status_note": "HELD in review - not surfaced. Draft proposal at the client's $384. Job 4535370 on PeoplePerHour; now 27 proposals, still OPEN FOR PROPOSALS."
+          "status_note": "NOT ACTIONABLE for Jay - PeoplePerHour is the account he dropped over the annual fee, so this must not go in front of him again. Kept on the board for reference only; nothing bid, nothing sent. Job itself is still OPEN FOR PROPOSALS at 27 proposals; prepress-only brief (trim, bleed, colour profile, PDF settings) with a USD 384 stated budget."
         }
       ],
       "rejects": [
