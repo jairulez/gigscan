@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-21 08:21 IST",
+  "updated": "2026-12-22 08:30 IST",
   "days": [
+    {
+      "date": "2026-12-22",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today. Freelancer API: 617 unique projects (swept to exhaustion, offsets 0-600), 53 lane-keyword matches reviewed at 0-60 bids - the rest were voice-recording gigs, Indonesian/Spanish WhatsApp sales-chat jobs at $8-30, CAD and robot-arm design, or excluded shapes (a dialer that calls 60 places at once with an AI voice, an 'authorized search scraper', a TradingView source-code extraction). Closest to lane and still rejected: 'Test an Experimental AI Platform with 20 Autonomous AI Agents - 48 Hours' (#40877791, $10-30, 55 bids) is QA of someone else's demo on a 48-hour clock; 'Cybersecurity Expert Interview for Agentic AI' (#40877321, $10-30, 22 bids) needs a practising cyber professional on a live call; 'Anthropic AI Architect for Enterprise Solutions' (#40877452, INR 12,500-37,500, 72 bids) is an enterprise architect hire, not a build. Guru (175 jobs, all 7 pages read): 'AI Voice Calling Job' (Under $250, 36 quotes) wants a script that dials 60 places simultaneously with an AI voice - mass unsolicited calling, excluded; 'Copilot AI Services' (77 quotes) is an ongoing MSP contractor seat; 'Brevo CRM Automation + B2B Cold Email' is cold-email blasting. PPH latest and page 2: nothing in lane - UK company formation, SEO retainers, URL removal, beta reading, a WordPress page at 76 proposals, a sample machinist, 'Cold Caller Needed for AI SaaS Product', plus the children's book prepress job we already track. Reddit r/forhire: the hiring posts were a $60 US-only research diary study, a Melbourne social VA needing an ABN, UGC creators at $800 for 40 videos and a $10/hr cold caller; r/slavelabour was offers only plus $10 human tasks (film your trading cards, find Arma 3 players). Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Tracked: Freelancer 40872016 (UiPath desktop form automation) is still active at 51 bids and its job closes 24 Dec. It stays dead under the 48h surfaced-unanswered rule; main's Mon 21 Dec follow-up is the only re-ask and no answer has come back yet. 40864271 was frozen by the platform (dead), 40875026 is dead by policy since 20 Dec. PeoplePerHour 4535370 is now at 32 proposals and still open - tracked only, PPH is the account Jay dropped over the annual fee, so it stays off his desk. Guru 2121848 dead (16 Dec), 2121779 dead (11 Dec). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Test an Experimental AI Platform with 20 Autonomous AI Agents - 48 Hours (#40877791, USD 10-30, 55 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "QA of a demo platform on a 48-hour clock for $10-30; thin budget and the shape is testing someone else's build, not delivering one. $20 deposit gate applies."
+        },
+        {
+          "title": "Cybersecurity Expert Interview for Agentic AI (#40877321, USD 10-30, 22 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Requires being interviewed as a practising cybersecurity professional on a live video call; not bot-executable and Jay's credentials would have to be claimed."
+        },
+        {
+          "title": "Anthropic AI Architect for Enterprise Solutions (#40877452, INR 12,500-37,500, 72 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Enterprise architect hire with client-facing solution design, not a fixed-scope build. $20 deposit gate applies."
+        },
+        {
+          "title": "AI Voice Calling Job (Guru, under $250, 36 quotes)",
+          "platform": "Guru",
+          "reason": "Build a script that calls up to 60 places at once with an AI voice - mass unsolicited calling, excluded by the hard filters."
+        },
+        {
+          "title": "Copilot AI Services (Guru, 77 quotes)",
+          "platform": "Guru",
+          "reason": "Ongoing MSP contractor seat for a Microsoft Copilot specialist; retainer shape with no fixed deliverable."
+        },
+        {
+          "title": "Brevo CRM Automation + B2B Cold Email (Guru)",
+          "platform": "Guru",
+          "reason": "Cold-email blasting at volume - excluded by the hard filters."
+        },
+        {
+          "title": "Cold Caller Needed for AI SaaS Product (PPH)",
+          "platform": "PeoplePerHour",
+          "reason": "Human cold-calling role, not a build; also outside PPH, the account Jay dropped."
+        },
+        {
+          "title": "SALES EXPERT - WARM and HOT Leads (Guru, $500-$1k)",
+          "platform": "Guru",
+          "reason": "Lead-generation outreach role, and the brief opens with an explicit 'DO NOT APPLY USING AI' - a client NO AI instruction permanently disqualifies the job."
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "notes": [
