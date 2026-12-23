@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-22 08:30 IST",
+  "updated": "2026-12-23 08:15 IST",
   "days": [
+    {
+      "date": "2026-12-23",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today. Freelancer API: 657 unique projects (swept to exhaustion, offsets 0-630, then empty), 40 lane-keyword matches, 17 of those at 0-60 bids - all rejected: a local sales visit in Cullman, Urdu document translation, singer video production, a $10-20 novel translation, reel editing, Delta SCARA robot programming, $6-15/hr Excel and price-extraction jobs, and a 'looking for multi-model AI API providers' sourcing request that is buying access rather than building anything. The lane builds that did appear were saturated: 'AI Video Automation Platform Development' (#40878601, INR 12,500-37,500, 78 bids), 'AI Recruitment Workflow Automation' (#40879309, NZD 30-250, 79 bids), 'n8n Facebook Lead Automation Setup' (#40879638, INR 1,500-12,500, 79 bids), 'AI WhatsApp Lead Automation' (#40878622, INR 1,500-12,500, 75 bids), plus excluded shapes (an 'Ultra-Fast Depop Discord Listing Bot', a high-volume Google scraper, an 'Aviator gaming predictor bot'). Guru: all 7 pages of the 170 live jobs read. The only AI-lane posts were 'Administration, Business Support & AI' (a VA role at $15-25/hr, 105 quotes), the same 'Copilot AI Services' MSP seat and 'AI Voice Calling Job' dialer from yesterday, and 'Cyber Stalking, Reputation management'. PPH: latest plus pages 2 and 3, all 63 live projects parsed with proposal counts. Nothing in the automation lane with thin competition - the closest were 'Cloud AI Video Generator with Consistent Characters and Voices' ($352 for a 30-day ComfyUI/voice-clone platform, wildly under-scoped for the money, 30 proposals), 'WhatsApp blackout/removals' (23 proposals - account removal, an excluded shape), 'Backlink Connection platform beta testing' (5 proposals, testing someone else's product) and a PHP contact-form bug fix at 61 proposals. Reddit r/forhire: the only lane post was an 'end-to-end AI creative automation system' at $15/hr, an ongoing hourly rate rather than a fixed build; the rest were for-hire ads, a hybrid NY AI/analytics role, an on-camera host and a $20-150/hr trading gig. r/slavelabour: offers only, plus a $120-150/month YouTube host task. Truelancer remains suspended (since Nov 18); Upwork not retried. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Tracked: Freelancer 40872016 (UiPath desktop form automation) is active at 52 bids and its job closes tomorrow, 24 Dec. It stays dead under the 48h surfaced-unanswered rule - main's Mon 21 Dec follow-up is the only re-ask and no answer has come back, so if no go arrives today the job closes un-bid. 40864271 frozen by the platform (dead), 40875026 dead by policy (20 Dec). PeoplePerHour 4535370 tracked only - PPH is the account Jay dropped over the annual fee, so it stays off his desk. Guru 2121848 dead (16 Dec), 2121779 dead (11 Dec). Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "peopleperhour",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "AI Video Automation Platform Development (#40878601, INR 12,500-37,500, 78 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Full video-automation platform scope with 78 competing bids; the budget does not cover the build. $20 deposit gate applies."
+        },
+        {
+          "title": "AI Recruitment Workflow Automation (#40879309, NZD 30-250, 79 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Budget ceiling of NZD 250 against a recruitment workflow build, with 79 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "n8n Facebook Lead Automation Setup (#40879638, INR 1,500-12,500, 79 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "79 bids on a small n8n setup; competition far above the 20-50 bar and the budget is thin. $20 deposit gate applies."
+        },
+        {
+          "title": "Cloud AI Video Generator with Consistent Characters and Voices (PPH, $352, 30 proposals)",
+          "platform": "PeoplePerHour",
+          "reason": "A 30-day ComfyUI/Wan platform with character and voice consistency, lip-sync, libraries and exports for $352 - the budget is a fraction of the scope. Also on PPH, the account Jay dropped."
+        },
+        {
+          "title": "Looking for an end-to-end AI creative automation system (r/forhire, $15/hr)",
+          "platform": "Reddit",
+          "reason": "Hourly at $15/hr for an end-to-end system, which is an ongoing hire rather than a fixed-scope build."
+        },
+        {
+          "title": "Looking for Reliable Multi-Model AI API Providers (OpenAI, Claude, Gemini, Azure) (#40879512, USD 100-300, 56 bids)",
+          "platform": "Freelancer",
+          "reason": "Sourcing API access or reselling capacity, not a build; no deliverable to scope."
+        },
+        {
+          "title": "WhatsApp blackout/removals (PPH, $320, 23 proposals)",
+          "platform": "PeoplePerHour",
+          "reason": "WhatsApp account removal work - an excluded shape, and PPH is off Jay's desk."
+        },
+        {
+          "title": "Cyber Stalking, Reputation management (Guru)",
+          "platform": "Guru",
+          "reason": "Reputation-management work with a stalking framing; excluded shape."
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "notes": [
