@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-24 08:32 IST",
+  "updated": "2026-12-25 08:23 IST",
   "days": [
+    {
+      "date": "2026-12-25",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today. Freelancer API: 531 unique projects (swept to exhaustion, offsets 0-510 then empty), 11 lane-keyword matches at 0-60 bids, all rejected - 'WhatsApp Blast Promo Penjualan' (#40881927) is spam blasting, 'Sell Agentic AI to Agencies' (#40882087, USD 10-30) is a sales role, 'Generate 100 Verified Calling Leads' (#40881569) is lead harvesting, 'Lucky Jet Betting Automation' (#40882437) is a betting bot, and 'Claude-Powered Video Editor' (#40881792, INR 5,000-8,000, 52 bids) is about $60-95 for a video pipeline; the rest were admin chat, EPF filing, SEO and an insect-collecting field job. Guru: all 7 pages of the 172 live jobs read - nothing new in the automation lane, the same Copilot MSP seat, VA-with-AI role, AI voice dialer and reputation-management posts are still listed. Reddit r/forhire: hiring posts were a $17/hr hiring coordinator, a $60-90/week content role, YC full-time engineer roles and an on-camera host; r/slavelabour was offers plus small human tasks (a UK driving slot, archived magazine images, $1-per-person Android bug reports). Truelancer remains suspended (since Nov 18); Upwork not retried. PeoplePerHour dropped from the scan on main's 24 Dec instruction and not read today. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "Closed out: Freelancer 40872016 (UiPath desktop form automation) went dead un-bid. Its window ran out at 22:42 IST on 24 Dec and the platform now shows it frozen with 54 bids; Jay never gave a go, so nothing was sent and no deposit was touched. It was already counted dead under the 48h rule, so the counters stay at 64 dead. Also dead: 40864271 (platform-frozen), 40875026 (WhatsApp policy), Guru 2121848 and 2121779. PeoplePerHour entries stay on the board as history only - the board is no longer scanned. Shopify 2121234 response watch: no email yet."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "Claude-Powered Video Editor (#40881792, INR 5,000-8,000, 52 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "Roughly $60-95 for a video editing pipeline; well under the USD 200 floor and 52 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "Sell Agentic AI to Agencies (#40882087, USD 10-30, 16 bids) - lane 2",
+          "platform": "Freelancer",
+          "reason": "A sales/outreach role, not a build; not bot-executable delivery."
+        },
+        {
+          "title": "WhatsApp Blast Promo Penjualan (#40881927, USD 250-750, 10 bids)",
+          "platform": "Freelancer",
+          "reason": "Bulk WhatsApp promotional blasting - excluded shape (spam blasting)."
+        },
+        {
+          "title": "Generate 100 Verified Calling Leads (#40881569, USD 30-250, 29 bids)",
+          "platform": "Freelancer",
+          "reason": "Personal-contact lead harvesting for cold calling - excluded shape."
+        },
+        {
+          "title": "Lucky Jet Betting Automation (#40882437, USD 2-8/hr, 54 bids)",
+          "platform": "Freelancer",
+          "reason": "Betting bot at $2-8/hr; excluded shape and no real budget."
+        },
+        {
+          "title": "[Hiring] Part-Time Hiring Coordinator | $17/hr (r/forhire)",
+          "platform": "Reddit",
+          "reason": "Human admin role at an hourly rate, no deliverable to scope."
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "notes": [
@@ -348,7 +400,7 @@
           "bids": 49,
           "client": "posted 17 Dec 22:42 IST; bidding closes Thu 24 Dec ~22:13 IST; payment verification unknown",
           "status": "dead",
-          "status_note": "DROPPED 20 Dec 2026 - surfaced to Jay 18 Dec 08:16 with the INR 24,000 draft as an editable field; no reply by the 48h mark (20 Dec 08:16), so the surfaced-unanswered rule applies. Nothing bid, nothing sent. Main's follow-up on Mon 21 Dec is the only re-ask; the job itself stays open until Thu 24 Dec ~22:13 IST and is at 49 bids, so a yes before then would revive it."
+          "status_note": "DEAD 25 Dec 2026 - job closed un-bid. Surfaced to Jay 18 Dec 08:16 with the INR 24,000 draft as an editable field; no reply by the 48h mark (20 Dec 08:16), so the surfaced-unanswered rule applied, and main's Mon 21 Dec follow-up was the only re-ask. The bid window ran out at 22:42 IST on 24 Dec; the platform now shows the project frozen with 54 bids and nothing from us. No bid, no deposit, no client contact."
         }
       ],
       "rejects": [
