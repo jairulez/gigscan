@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-25 08:23 IST",
+  "updated": "2026-12-26 08:31 IST",
   "days": [
+    {
+      "date": "2026-12-26",
+      "notes": [
+        {
+          "type": "info",
+          "text": "No new picks today. Freelancer API: 504 unique projects (swept to exhaustion, offsets 0-480 then empty), 17 lane-keyword matches at 0-60 bids, all rejected - the AI-keyword hits were sales and commission roles ('US High-Ticket AI Sales Closer' USD 3,000-5,000 but it is a closer job, 'B2B Sales Partner - ERP, AI & Business Automation' commission-only, 'Commission Sales Agent for Software'), Excel copy-extraction jobs at INR 750-1,250, a Vietnamese-language AI rescue-robot design brief, a ChatGPT coding learning guide (content writing, 38 bids) and 'Static Agent Bullet Points' (copywriting, 45 bids). Guru: all 7 pages of the 170 live jobs read, the same rotation as the last three days - no new automation post. Reddit r/forhire: hiring posts were a daily content task, an anime/manga fan project, per-view TikTok editors and a $500/mo B2B appointment setter; the rest were for-hire ads. r/slavelabour: offers plus small tasks (subtitle timing, video generation, a UK driving slot). Truelancer remains suspended (since Nov 18); Upwork not retried; PeoplePerHour not read. No proposals sent; no bids, quotes or client contact."
+        },
+        {
+          "type": "warn",
+          "text": "No open decisions. Freelancer 40872016 closed un-bid on 24 Dec (frozen at 54 bids), 40864271 platform-frozen, 40875026 dead by WhatsApp policy, Guru 2121848 and 2121779 dead. PeoplePerHour entries stay on the board as history only. Shopify 2121234 response watch: no email yet. Fifth consecutive day with no pick above the bar - the boards are running thin over the holidays, and the lane jobs that do appear are saturated (38-59 bids) or priced under the floor."
+        }
+      ],
+      "boards": [
+        "freelancer-api",
+        "guru",
+        "reddit-forhire",
+        "reddit-slavelabour"
+      ],
+      "picks": [],
+      "rejects": [
+        {
+          "title": "US High-Ticket AI Sales Closer (#40883408, USD 3,000-5,000, 6 bids)",
+          "platform": "Freelancer",
+          "reason": "A commission sales-closer role, not a build; not bot-executable delivery."
+        },
+        {
+          "title": "B2B Sales Partner - ERP, AI & Business Automation (#40883140, EUR 250-750, 20 bids)",
+          "platform": "Freelancer",
+          "reason": "Commission-based sales partnership, not a deliverable to scope."
+        },
+        {
+          "title": "Create ChatGPT Coding Learning Guide (#40883364, INR 12,500-37,500, 38 bids)",
+          "platform": "Freelancer",
+          "reason": "Content writing about ChatGPT, not an automation build; 38 bids. $20 deposit gate applies."
+        },
+        {
+          "title": "Static Agent Bullet Points (#40883574, USD 250-750, 45 bids)",
+          "platform": "Freelancer",
+          "reason": "Copywriting task, not a build; 45 bids."
+        },
+        {
+          "title": "Thiet Ke Robot Cuu Ho AI (#40883049, USD 750-1,500, 32 bids)",
+          "platform": "Freelancer",
+          "reason": "Hardware rescue-robot design brief written in Vietnamese, outside the lane and needing mechanical design work."
+        },
+        {
+          "title": "[Hiring] TikTok & Instagram editors, pay per view (r/forhire)",
+          "platform": "Reddit",
+          "reason": "Per-view content work at EUR 0.50 per 1,000 views, not a build and no fixed budget."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "notes": [
